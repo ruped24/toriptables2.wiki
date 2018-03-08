@@ -39,6 +39,9 @@ Search: blockDotOnion
 ```bash
 sed -i 's/debian-tor/tor/' toriptables2.py
 ```
+```bash
+sudo systemctl enable tor
+```
 
 [Notification Error:](https://wiki.archlinux.org/index.php/Desktop_notifications)
 ```bash
