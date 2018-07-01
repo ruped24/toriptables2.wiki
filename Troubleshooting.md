@@ -29,6 +29,15 @@ Search: blockDotOnion
 [**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
 ***
+**Error: Getting public IP**
+
+
+`Still waiting for IP address`... is stuck in loop and gets IP after 12 retries -- One minute.
+
+**[Fix](https://github.com/ruped24/toriptables2/commit/6c2f9a339137e719c6b23db867815c9e8f931245?diff=unified):**
+Download the latest version.
+
+***
 ### Distro Specific Fix:
 
 | Distro | [Tor User ID](https://github.com/ruped24/toriptables2/blob/master/toriptables2.py#L31) |
