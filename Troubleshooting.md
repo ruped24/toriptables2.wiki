@@ -36,7 +36,7 @@ Search: blockDotOnion
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/6c2f9a339137e719c6b23db867815c9e8f931245?diff=unified):**
 
-Download the latest version.
+Download the latest version of toriptables2.
 
 ***
 ### Distro Specific Fix:
