@@ -34,7 +34,7 @@ Search: blockDotOnion
 
 `Still waiting for IP address`... is stuck in a loop and gets IP after 12 retries -- One minute.
 
-**[Fix](https://github.com/ruped24/toriptables2/commit/6c2f9a339137e719c6b23db867815c9e8f931245?diff=unified):**
+**The [Fix](https://github.com/ruped24/toriptables2/commit/6c2f9a339137e719c6b23db867815c9e8f931245?diff=unified):**
 Download the latest version.
 
 ***
