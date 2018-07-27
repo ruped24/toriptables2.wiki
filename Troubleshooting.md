@@ -41,9 +41,9 @@ Download the latest version of [toriptables2](https://github.com/ruped24/toripta
 ***
 ### Distro Specific Fix:
 
-| Distro | [Tor User ID](https://github.com/ruped24/toriptables2/blob/master/toriptables2.py#L31) |
-| --- | --- |
-| [Arch](https://wiki.archlinux.org/index.php/tor#Torsocks)  | tor |
+| Distro | [Tor User ID](https://github.com/ruped24/toriptables2/blob/master/toriptables2.py#L31) |DNSPort|
+| --- | --- | --- |
+| [Arch](https://wiki.archlinux.org/index.php/tor#Torsocks)  | tor | [5300](https://github.com/ruped24/toriptables2/pull/5/commits/c0a686ef8ee0c7dfa5c1c4afa7830c5a8e44911a) |
 | [Fedora](http://blog.mclemon.io/fedora-getting-tor-and-selinux-to-play-nice) | toranon  |
 
 ```bash
