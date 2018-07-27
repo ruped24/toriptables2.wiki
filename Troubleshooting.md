@@ -41,11 +41,6 @@ Download the latest version of [toriptables2](https://github.com/ruped24/toripta
 ***
 ### Distro Specific Fix:
 
-**This is for Arch Linux:** 
-
-[toriptables2_arch.py](https://github.com/lavanoid/toriptables2/tree/62059754a74e46912065e867492da56e2a253841)
-
-
 | Distro | [Tor User ID](https://github.com/ruped24/toriptables2/blob/master/toriptables2.py#L31) |
 | --- | --- |
 | [Arch](https://wiki.archlinux.org/index.php/tor#Torsocks)  | tor |
