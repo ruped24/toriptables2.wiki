@@ -32,7 +32,7 @@ Search: blockDotOnion
 **Error: Getting public IP**
 
 
-`Still waiting for IP address`... is stuck in a loop and gets IP after 12 retries -- 1 minute.
+`Still waiting for IP address`... is stuck in a loop and gets an IP after 12 retries -- 1 minute.
 
 `Still waiting for IP address`... is stuck in a loop and never gets an IP address.
 
