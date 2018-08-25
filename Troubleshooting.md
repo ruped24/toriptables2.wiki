@@ -32,11 +32,16 @@ Search: blockDotOnion
 **Error: Getting public IP**
 
 
-`Still waiting for IP address`... is stuck in a loop and gets IP after 12 retries -- One minute.
+`Still waiting for IP address`... is stuck in a loop and gets IP after 12 retries -- 1 minute.
+
+`Still waiting for IP address`... is stuck in a loop and never gets an IP address.
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/6c2f9a339137e719c6b23db867815c9e8f931245?diff=unified):**
 
-Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
+1. Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
+
+2. Purge and re-install tor. `toriptables2` needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
+
 
 ***
 ### Distro Specific Fix:
