@@ -34,7 +34,7 @@ Search: blockDotOnion
 
 `Still waiting for IP address`... is stuck in a loop and gets an IP after 12 retries -- 1 minute.
 
-`Still waiting for IP address`... is stuck in a loop and never gets an IP address.
+`[!] Can't get public ip address!`... I never get an IP address.
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/6c2f9a339137e719c6b23db867815c9e8f931245?diff=unified):**
 
