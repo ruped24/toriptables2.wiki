@@ -1,4 +1,6 @@
 ### [Excellent Firefox Privacy Add-ons](https://privacytoolsio.github.io/privacytools.io/#addons) ###
+
+### [Firefox configuration hardening](https://github.com/pyllyukko/user.js#userjs)
 ***
 
 **Firefox Release  45.0 March 8, 2016:**
