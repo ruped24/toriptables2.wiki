@@ -37,7 +37,7 @@ Search: blockDotOnion
 
 `[!] Can't get public ip address!`... 
 
-Never get an IP address... Python traceback errors
+Never get an IP address... Traceback `httplib.BadStatusLine: ''`
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/8bbe6c71bb37e7cb8cae739543a18df3a4eb9b11):**
 
