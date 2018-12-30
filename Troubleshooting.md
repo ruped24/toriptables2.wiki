@@ -41,7 +41,7 @@ Never get an IP address... Python traceback errors
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/8bbe6c71bb37e7cb8cae739543a18df3a4eb9b11):**
 
-1.  Test and verify get IP location [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0).
+1.  Test and verify "Getting public IP" location [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0).
 
 1.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
 
