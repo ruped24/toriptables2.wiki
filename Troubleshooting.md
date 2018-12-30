@@ -33,7 +33,6 @@ Search: blockDotOnion
 ***
 **Error: Getting public IP**
 
-
 `Still waiting for IP address`... is stuck in a loop and gets an IP after 12 retries -- 1 minute.
 
 `[!] Can't get public ip address!`... 
@@ -42,9 +41,11 @@ Never get an IP address... Python traceback errors
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/8bbe6c71bb37e7cb8cae739543a18df3a4eb9b11):**
 
-1. Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
+1.  Test and verify get IP location [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0).
 
-2. Purge and re-install _tor_. `toriptables2` needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
+1.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
+
+1.  Purge and re-install _tor_. `toriptables2` needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
 
 
 ***
