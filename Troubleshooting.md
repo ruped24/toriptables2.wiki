@@ -36,7 +36,9 @@ Search: blockDotOnion
 
 `Still waiting for IP address`... is stuck in a loop and gets an IP after 12 retries -- 1 minute.
 
-`[!] Can't get public ip address!`... I never get an IP address.
+`[!] Can't get public ip address!`... 
+
+Never get an IP address... Python traceback errors
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/8bbe6c71bb37e7cb8cae739543a18df3a4eb9b11):**
 
