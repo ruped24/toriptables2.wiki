@@ -38,7 +38,7 @@ Search: blockDotOnion
 
 `[!] Can't get public ip address!`... I never get an IP address.
 
-**The [Fix](https://github.com/ruped24/toriptables2/commit/6c2f9a339137e719c6b23db867815c9e8f931245?diff=unified):**
+**The [Fix](https://github.com/ruped24/toriptables2/commit/8bbe6c71bb37e7cb8cae739543a18df3a4eb9b11):**
 
 1. Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
 
