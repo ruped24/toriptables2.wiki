@@ -39,7 +39,7 @@ Search: blockDotOnion
 
 Never get an IP address... Traceback `httplib.BadStatusLine: ''`
 
-**The [Fix](https://github.com/ruped24/toriptables2/commit/8bbe6c71bb37e7cb8cae739543a18df3a4eb9b11):**
+**The [Fix](https://github.com/ruped24/toriptables2/commit/74969aa919f0e93f74bc2607317fe2477b97b84e):**
 
 1.  Test and verify "Getting public IP" location [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0).
 
