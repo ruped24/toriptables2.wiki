@@ -43,9 +43,11 @@ Never get an IP address... Traceback `httplib.BadStatusLine: ''`
 
 1.  Test and verify "Getting public IP" location [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0).
 
-1.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
+* ` time curl -s http://ident.me/.json | python3 -c "import sys,json; print(json.load(sys.stdin)['address'])"`
 
-1.  Purge and re-install _tor_. `toriptables2` needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
+2.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
+
+3.  Purge and re-install _tor_. `toriptables2` needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
 
 
 ***
