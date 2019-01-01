@@ -43,7 +43,7 @@ Never get an IP address... Traceback `httplib.BadStatusLine: ''`
 
 1.  Test and verify "Getting public IP" with this [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0) or copy/paste below in a terminal.
 
-* ` time curl -s http://ident.me/.json | python3 -c "import sys,json; print(json.load(sys.stdin)['address'])"`
+* `time curl -s http://ident.me/.json | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['address'])"`
 
 2.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
 
