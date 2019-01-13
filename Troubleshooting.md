@@ -37,8 +37,6 @@ Search: blockDotOnion
 
 `[!] Can't get public ip address!`... 
 
-Never get an IP address... Traceback `httplib.BadStatusLine: ''`
-
 **The [Fix](https://github.com/ruped24/toriptables2/commit/74969aa919f0e93f74bc2607317fe2477b97b84e):**
 
 1.  Test and verify "Getting public IP" with this [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0) or copy/paste below in a terminal.
