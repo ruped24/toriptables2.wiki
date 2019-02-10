@@ -82,7 +82,7 @@ sudo apt install mate-notification-daemon
 
 > Why do I get an IPv6 Address and [whatismyipaddress](https://whatismyipaddress.com/) shows [my real location](https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/)?
 
- [**Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) at the OS level. Copy/Paste below.
+ [**Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) at the OS level. Copy/Paste below. _preferred method_
  
 1.  `sysctl -w net.ipv6.conf.default.disable_ipv6=1`
 
