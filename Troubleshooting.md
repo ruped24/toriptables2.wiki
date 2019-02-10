@@ -27,9 +27,6 @@ Search: blockDotOnion
 
 `network.dns.blockDotOnion user set  boolean false`
 
-
-[**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
-
 ***
 **Error: Getting public IP**
 
@@ -91,6 +88,7 @@ sudo apt install mate-notification-daemon
 
 1.  `sysctl -w net.ipv6.conf.all.disable_ipv6=1`
 
+[**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 > Is Tor Really Anonymous?
 
  Well, I'll leave you with [this](http://lmgtfy.com/?q=Is+Tor+Really+Anonymous).
