@@ -70,27 +70,27 @@ sudo apt install mate-notification-daemon
 
 ***
 ### Frequently Asked Questions:
-Q. Is there an easier way to install toriptables2 without all the command-line hacking?
+> Is there an easier way to install toriptables2 without all the command-line hacking?
 
-A. Not at this time.  Hopefully in the future the Kali Gods will add **toriptables2** to [Kali Linux repo](https://bugs.kali.org/view.php?id=3983).
+ Not at this time.  Hopefully in the future the Kali Gods will add **toriptables2** to [Kali Linux repo](https://bugs.kali.org/view.php?id=3983).
 
-Q. I was looking for something that's easy to install that will give anonymity and work on Windows.
+> I was looking for something that's easy to install that will give anonymity and work on Windows.
 
-A. Installing the [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en) probably would be the path of least resistance.
+ Installing the [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en) probably would be the path of least resistance.
 
-Q. I see it's written in Python.  Will it work on Windows?
+> I see it's written in Python.  Will it work on Windows?
 
-A. Not at this time.  Iptables is not native to Windows.
+ Not at this time.  Iptables is not native to Windows.
    At the rate Microsoft is making [Windows more Linux like](https://msdn.microsoft.com/en-us/commandline/wsl/faq), maybe in the near future...
 
-Q. Why do I get an IPv6 Address and [whatismyipaddress](https://whatismyipaddress.com/) shows [my real location](https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/)?
+> Why do I get an IPv6 Address and [whatismyipaddress](https://whatismyipaddress.com/) shows [my real location](https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/)?
 
-A. [**Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) at the OS level. Copy/Paste below.
+ [**Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) at the OS level. Copy/Paste below.
  
 1.  `sysctl -w net.ipv6.conf.default.disable_ipv6=1`
 
 1.  `sysctl -w net.ipv6.conf.all.disable_ipv6=1`
 
-Q. Is Tor Really Anonymous?
+> Is Tor Really Anonymous?
 
-A. Well, I'll leave you with [this](http://lmgtfy.com/?q=Is+Tor+Really+Anonymous).
+ Well, I'll leave you with [this](http://lmgtfy.com/?q=Is+Tor+Really+Anonymous).
