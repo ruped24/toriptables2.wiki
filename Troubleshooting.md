@@ -5,9 +5,9 @@
 
 **Firefox Release  45.0 March 8, 2016:**
 
-Introduce a new preference (network.dns.blockDotOnion) to allow blocking .onion at the DNS level.
+Introduce a [new](https://www.mozilla.org/en-US/firefox/45.0/releasenotes/) preference (network.dns.blockDotOnion) to allow blocking .onion at the DNS level.
 
-The [new](https://www.mozilla.org/en-US/firefox/45.0/releasenotes/) "feature" is _enabled_ by default to block .onion addresses.
+The new "feature" is _enabled_ by default to block .onion addresses.
 
 **Browser Error:**
 
