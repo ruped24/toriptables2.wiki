@@ -1,4 +1,4 @@
-### [Excellent Firefox Privacy Add-ons](https://privacytoolsio.github.io/privacytools.io/#addons) ###
+### [Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons) ###
 
 ### [Firefox configuration hardening](https://github.com/pyllyukko/user.js#userjs)
 ***
