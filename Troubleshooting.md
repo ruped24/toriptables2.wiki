@@ -89,6 +89,36 @@ sudo apt install mate-notification-daemon
 1.  `sysctl -w net.ipv6.conf.all.disable_ipv6=1`
 
 [**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
+
+> Is there another way to set Tor's IP address changing interval without using [tor_ip_switcher](https://github.com/ruped24/tor_ip_switcher#tor_ip_switcher)?
+
+ Yes. See Advance tweaks below.  Note: "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)".
+
 > Is Tor Really Anonymous?
 
  Well, I'll leave you with [this](http://lmgtfy.com/?q=Is+Tor+Really+Anonymous).
+
+***
+## Advance tweaks:
+
+To make Tor automatically change your IP address every 60 seconds.
+
+**Append the following lines below in /etc/tor/torrc:**
+
+* Don't forget to send tor's daemon process SIGHUP `sudo kill -HUP $(pidof tor)` to reload the configuration.
+
+```
+## If 0, CircuitBuildTimeout adaptive learning is disabled. (Default: 1)
+LearnCircuitBuildTimeout 0
+
+## Circuit that was first used at most NUM seconds ago
+MaxCircuitDirtiness 60
+
+## Every NUM seconds consider whether to build a new circuit
+NewCircuitPeriod 60
+```
+**Trust, but verify.**
+
+
+
+
