@@ -99,7 +99,7 @@ sudo apt install mate-notification-daemon
  Well, I'll leave you with [this](http://lmgtfy.com/?q=Is+Tor+Really+Anonymous).
 
 ***
-## Advance tweaks:
+### Advance tweaks:
 
 To make Tor automatically change your IP address every 60 seconds.
 
