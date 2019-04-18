@@ -82,7 +82,7 @@ sudo apt install mate-notification-daemon
 
 > Does it work on the raspberrypi3?
 
-Yes. Tested on raspberrypi3 4.9.35-v7+ #1014 SMP Fri Jun 30 14:47:43 BST 2017 armv7l GNU/Linux
+[Yes](https://drive.google.com/open?id=1TSVscTjRWtcV_wP8Tsn4YEB9F8SOi35p). Tested on raspberrypi3 4.9.35-v7+ armv7l GNU/Linux
 
 > **Why do I get an IPv6 Address:**  [Whatismyipaddress](https://whatismyipaddress.com/) shows [my real location](https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/)?
 
