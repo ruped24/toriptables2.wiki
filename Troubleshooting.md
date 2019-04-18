@@ -109,8 +109,6 @@ To make Tor automatically change your IP address every 60 seconds.
 
 **Append the following lines below in `/etc/tor/torrc`:**
 
-Don't forget to send tor's daemon process SIGHUP `sudo kill -HUP $(pidof tor)` to reload the configuration.
-
 ```
 ## If 0, CircuitBuildTimeout adaptive learning is disabled. (Default: 1)
 LearnCircuitBuildTimeout 0
@@ -121,6 +119,8 @@ MaxCircuitDirtiness 60
 ## Every NUM seconds consider whether to build a new circuit
 NewCircuitPeriod 60
 ```
+Don't forget to send tor's daemon process SIGHUP `sudo kill -HUP $(pidof tor)` to reload the configuration.
+
 **Trust, but verify.**
 
 
