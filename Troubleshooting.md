@@ -119,7 +119,7 @@ MaxCircuitDirtiness 60
 ## Every NUM seconds consider whether to build a new circuit
 NewCircuitPeriod 60
 ```
-Send tor's daemon process SIGHUP `sudo kill -HUP $(pidof tor)` to reload the configuration.
+Send tor's daemon process a SIGHUP `sudo kill -HUP $(pidof tor)` to reload the configuration.
 
 **Trust, but verify.**
 
