@@ -105,7 +105,7 @@ sudo apt install mate-notification-daemon
 ***
 ### Advance tweaks:
 
-To configure Tor to automatically change your IP address every 60 seconds.
+To configure Tor's circuitry to automatically change your IP address every 60 seconds.
 
 **Edit and append the following lines below in `/etc/tor/torrc`:**
 
@@ -119,7 +119,7 @@ MaxCircuitDirtiness 60
 ## Every NUM seconds consider whether to build a new circuit
 NewCircuitPeriod 60
 ```
-Send tor's daemon process a SIGHUP `sudo kill -HUP $(pidof tor)` to reload the configuration.
+Send Tor's daemon process a SIGHUP `sudo kill -HUP $(pidof tor)` to reload the configuration.
 
 **Trust, but verify.**
 
