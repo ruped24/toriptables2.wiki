@@ -107,7 +107,7 @@ sudo apt install mate-notification-daemon
 
 To make Tor automatically change your IP address every 60 seconds.
 
-**Append the following lines below in `/etc/tor/torrc`:**
+**Edit and append the following lines below in `/etc/tor/torrc`:**
 
 ```
 ## If 0, CircuitBuildTimeout adaptive learning is disabled. (Default: 1)
