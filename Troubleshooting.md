@@ -98,7 +98,7 @@ sudo apt install mate-notification-daemon
 
  Yes. See Advance tweaks below.  Note: "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)".
 
->  Can we change the time of the loop?
+>  Can we change the time of the loop [?] Still waiting for IP address...
 
  Yes. Change the [sleep](https://github.com/ruped24/toriptables2/blob/74969aa919f0e93f74bc2607317fe2477b97b84e/toriptables2.py#L72) time. The default is 5 seconds.
 
