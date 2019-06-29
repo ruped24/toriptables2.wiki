@@ -78,7 +78,7 @@ sudo apt install mate-notification-daemon
 > I see it's written in Python.  Will it work on Windows?
 
  Not at this time.  Iptables is not native to Windows.
-   At the rate Microsoft is making [Windows more Linux like](https://msdn.microsoft.com/en-us/commandline/wsl/faq), maybe in the near future...
+   At the rate Microsoft is making [Windows more Linux like](https://msdn.microsoft.com/en-us/commandline/wsl/faq), maybe in the [near future](https://devblogs.microsoft.com/commandline/shipping-a-linux-kernel-with-windows/)...
 
 > Does it work on the raspberrypi3?
 
