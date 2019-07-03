@@ -12,6 +12,7 @@ The new "feature" is _enabled_ by default to block .onion addresses.
 **Browser Error:**
 
 "Hmm. We're having trouble finding that site." 
+
 "Firefox can’t find the server at abcxyz.onion" and "problems loading page"
 
 **The Browser Fix:**
