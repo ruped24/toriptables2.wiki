@@ -13,7 +13,7 @@ The new "feature" is _enabled_ by default to block .onion addresses.
 
 "Hmm. We're having trouble finding that site." 
 
-"We can't connect to server at www[dot]abcxyz.onion"
+"We can't connect to server at abcdevwxyz.onion"
 
 **The Browser Fix:**
 
