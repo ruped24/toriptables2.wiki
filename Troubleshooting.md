@@ -96,6 +96,10 @@ sudo apt install mate-notification-daemon
 
 [**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
+> Why toriptables2 script doesn't support [IPv6](https://2019.www.torproject.org/docs/faq.html.en#IPv6)?
+
+As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is less anonymous than Tor over IPv4.
+
 > Is there another way to set Tor's IP address changing interval without using [tor_ip_switcher](https://github.com/ruped24/tor_ip_switcher#tor_ip_switcher)?
 
  Yes. See Advance tweaks below.  Note: "Looks like it's got a [10-second minimum](https://trac.torproject.org/projects/tor/ticket/5259#comment:1)".
