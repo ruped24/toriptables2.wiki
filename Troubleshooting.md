@@ -93,13 +93,13 @@ sudo apt install mate-notification-daemon
 
 > **Why do I get an IPv6 Address:**  [Whatismyipaddress](https://whatismyipaddress.com/) shows [my real location](https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/)?
 
- ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) at the OS level. Copy/Paste below. _preferred method_
+ ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) at the OS level. Copy/Paste below. **_preferred method_**
 
 1.  `sysctl -w net.ipv6.conf.default.disable_ipv6=1`
 
 1.  `sysctl -w net.ipv6.conf.all.disable_ipv6=1`
 
-[**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
 > Why toriptables2 script doesn't support [IPv6](https://2019.www.torproject.org/docs/faq.html.en#IPv6)?
 
