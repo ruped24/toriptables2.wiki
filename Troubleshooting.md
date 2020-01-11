@@ -101,7 +101,7 @@ sudo apt install mate-notification-daemon
 
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
-> Why toriptables2 script doesn't support [IPv6](https://2019.www.torproject.org/docs/faq.html.en#IPv6)?
+> Why toriptables2 script doesn't support [IPv6](https://2019.www.torproject.org/docs/faq.html.en#IPv6) only host/computer?
 
 As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is less anonymous than Tor over IPv4.
 
