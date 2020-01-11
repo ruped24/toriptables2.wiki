@@ -122,7 +122,8 @@ As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is les
 
 To configure Tor's circuitry to automatically change your IP address every 60 seconds.
 
-**[Edit](https://drive.google.com/open?id=1mad0IpHFQkND05Up8TJJEIwAQC9gTBxq): Copy/paste and save the following lines below in `/etc/tor/torrc`.**
+![#0edb0e](https://placehold.it/15/0edb0e/000000?text=+)
+ **[Edit](https://drive.google.com/open?id=1mad0IpHFQkND05Up8TJJEIwAQC9gTBxq): Copy/paste and save the following lines below in `/etc/tor/torrc`.**
 
 ```
 ## If 0, CircuitBuildTimeout adaptive learning is disabled. (Default: 1)
