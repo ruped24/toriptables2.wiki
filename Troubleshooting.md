@@ -99,6 +99,8 @@ sudo apt install mate-notification-daemon
 
 1.  `sysctl -w net.ipv6.conf.all.disable_ipv6=1`
 
+1. `sysctl -w net.ipv6.conf.lo.disable_ipv6=1`
+
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
 > Why toriptables2 script doesn't support [IPv6 only](https://2019.www.torproject.org/docs/faq.html.en#IPv6)  host/computer?
