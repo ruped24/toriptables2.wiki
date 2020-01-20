@@ -95,11 +95,11 @@ sudo apt install mate-notification-daemon
 
  ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) **at the OS level**. Copy/Paste below. **_preferred method_**
 
-1.  `sysctl -w net.ipv6.conf.default.disable_ipv6=1`
+1.  `sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1`
 
-1.  `sysctl -w net.ipv6.conf.all.disable_ipv6=1`
+1.  `sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1`
 
-1. `sysctl -w net.ipv6.conf.lo.disable_ipv6=1`
+1. `sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1`
 
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
