@@ -140,7 +140,7 @@ NewCircuitPeriod 60
 ```
 Send Tor's daemon process a SIGHUP `sudo kill -HUP $(pidof tor)` to reload the configuration.
 
-**Trust, but verify.**
+- [x] **Trust, but verify.**
 
 
 
