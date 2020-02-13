@@ -74,9 +74,6 @@ sudo apt install mate-notification-daemon
 
 ***
 ### Frequently Asked Questions:
-> Is there an easier way to install toriptables2 without all the command-line hacking?
-
- Not at this time.  Hopefully in the future the Kali Gods will add **toriptables2** to [Kali Linux repo](https://bugs.kali.org/view.php?id=3983).
 
 > I was looking for something that's easy to install that will give anonymity and work on Windows.
 
