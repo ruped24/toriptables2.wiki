@@ -119,7 +119,7 @@ As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is les
 
 > I was looking from a "free" VPN not Tor per se.  Do you know of any?
 
-You can give [VPN Gate](https://github.com/ruped24/autovpn2) a try. Your mileage may vary.
+You can give this [VPN Gate](https://github.com/ruped24/autovpn2) script a try. Your mileage may vary.
 
 ***
 ### Advance tweaks:
