@@ -79,6 +79,8 @@ sudo apt install mate-notification-daemon
 
 Personally, I compile my legacy Python 2.x standalone scripts to a Linux ELF 64-bit LSB executable using [Nuitka](https://nuitka.net/doc/user-manual.html).
 
+The created binaries can be made executable independent of the Python installation, with --standalone option.
+
 > I was looking for something that's easy to install that will give anonymity and work on Windows.
 
  Installing the [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en) probably would be the path of least resistance.
