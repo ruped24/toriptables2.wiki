@@ -39,7 +39,10 @@ Search: blockDotOnion
 
 `Still waiting for IP address`... is stuck in a loop and gets an IP after 12 retries -- 1 minute.
 
-`[!] Can't get public ip address!` 
+`[!] Can't get public ip address!`
+
+`Traceback (most recent call last): ... ValueError: Extra data: line 1 column 7 - line 1 column 15 (char 6 - 14`
+ 
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
 
