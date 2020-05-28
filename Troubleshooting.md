@@ -77,7 +77,7 @@ sudo apt install mate-notification-daemon
 
 > What about Python3.x compatibility and security going forward?
 
-Personally, I compile my legacy Python 2.x standalone scripts to a Linux [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) 64-bit LSB executable using [Nuitka](https://nuitka.net/doc/user-manual.html).
+Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) 64-bit LSB executable using [Nuitka](https://nuitka.net/doc/user-manual.html).
 
 You can find a complied Linux x86_64 binary executable under [release](https://github.com/ruped24/toriptables2/releases/tag/v2.0).
 
