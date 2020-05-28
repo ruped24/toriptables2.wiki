@@ -62,3 +62,5 @@ optional arguments:
 ┌─[mint@mint]─[~]
 └──╼2 (00:03:39) >>
 ```
+
+### [Linux x86_64 binary standalone executable](https://github.com/ruped24/toriptables2/releases/tag/v2.0)
