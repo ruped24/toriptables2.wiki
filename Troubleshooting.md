@@ -79,10 +79,7 @@ sudo apt install mate-notification-daemon
 
 Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) 64-bit LSB executable using [Nuitka](https://nuitka.net/doc/user-manual.html). 
 
-![#ffff00](https://placehold.it/15/ffff00/000000?text=+) You can find a complied Linux x86_64 binary executable under [release](https://github.com/ruped24/toriptables2/releases/tag/v2.0).
-
 The created binary executes independent of a Python installation.
-
 
 > I was looking for something that's easy to install that will give anonymity and work on Windows.
 
