@@ -1,5 +1,5 @@
 ```diff
-- Info: A complied Linux x86_64 binary executable can be found under release. See FAQ page.
+- Info: A complied Linux x86_64 binary executable can be found under release.
 ```
 
 ## [Installation options after downloading or cloning](https://www.youtube.com/watch?v=3mEpnzY5ZZo)
