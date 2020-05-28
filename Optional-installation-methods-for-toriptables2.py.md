@@ -1,6 +1,3 @@
-```diff
-- Info: A complied Linux x86_64 binary executable can be found under release.
-```
 
 ## [Installation options after downloading or cloning](https://www.youtube.com/watch?v=3mEpnzY5ZZo)
 
@@ -63,4 +60,3 @@ optional arguments:
 └──╼2 (00:03:39) >>
 ```
 
-### [Linux x86_64 binary standalone executable](https://github.com/ruped24/toriptables2/releases/tag/v2.0)
