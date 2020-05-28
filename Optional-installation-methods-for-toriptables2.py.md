@@ -1,3 +1,7 @@
+```diff
+- Info: You can find a complied Linux x86_64 binary executable under release. See FAQ page.
+```
+
 ## [Installation options after downloading or cloning](https://www.youtube.com/watch?v=3mEpnzY5ZZo)
 
 ### Executing toriptables2.py as a standalone executable:
