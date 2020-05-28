@@ -120,7 +120,7 @@ As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is les
 
 >  Can we change the time of the loop [?] Still waiting for IP address...
 
- Yes. Change the [sleep](https://github.com/ruped24/toriptables2/blob/74969aa919f0e93f74bc2607317fe2477b97b84e/toriptables2.py#L72) time. The default is 5 seconds.
+ Yes. Change the [sleep](https://github.com/ruped24/toriptables2/blob/c3d1db164c1d59295eaee780c4b9d24683ef161c/toriptables2.py#L72) time. The default is 5 seconds.
 
 > Is Tor Really Anonymous?
 
