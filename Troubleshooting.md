@@ -84,6 +84,10 @@ Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](h
 
 The created binary executes independent of a Python installation.
 
+You didn't answer my question -- would there be a version for Python3.x.
+
+Maybe in the future, but as for now, time is my enemy.
+
 > I was looking for something that's easy to install that will give anonymity and work on Windows.
 
  Installing the [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en) probably would be the path of least resistance.
