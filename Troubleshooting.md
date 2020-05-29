@@ -84,7 +84,7 @@ Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](h
 
 The created binary executes independent of a Python installation.
 
-You didn't answer my question -- would there be a version for Python3.x.
+Ok smart arse, you didn't answer my question -- would there be a version for Python3.x?
 
 Maybe in the future, but as for now, time is my enemy.
 
