@@ -41,7 +41,7 @@ Search: blockDotOnion
 
 `[!] Can't get public ip address!`
 
-`Traceback (most recent call last): ... ValueError: Extra data: line 1 column 7 - line 1 column 15 (char 6 - 14`
+[[Fixed]:](https://github.com/ruped24/toriptables2/commit/c506b3401c97d26e2768cea1a15538771cc6432a) `Traceback (most recent call last): ... ValueError: Extra data: line 1 column 7 - line 1 column 15 (char 6 - 14`
  
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
@@ -50,7 +50,7 @@ Search: blockDotOnion
 
 * `time curl -s http://ident.me/.json | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['address'])"`
 
-2.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
+2.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2). Updated Sat May 30, AM.
 
 3.  Purge and re-install _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
 
