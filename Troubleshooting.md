@@ -41,7 +41,7 @@ Search: blockDotOnion
 
 `[!] Can't get public ip address!`
 
-[[Fixed]:](https://github.com/ruped24/toriptables2/commit/c506b3401c97d26e2768cea1a15538771cc6432a) `Traceback (most recent call last): ... ValueError: Extra data: line 1 column 7 - line 1 column 15 (char 6 - 14`
+[[**Fixed**]:](https://github.com/ruped24/toriptables2/commit/c506b3401c97d26e2768cea1a15538771cc6432a) `Traceback (most recent call last): ... ValueError: Extra data: line 1 column 7 - line 1 column 15 (char 6 - 14`
  
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
