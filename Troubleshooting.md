@@ -51,7 +51,7 @@ Search: blockDotOnion
 | :red_circle: | http://ident.me/.json | 
 | :green_circle: | https://check.torproject.org/api/ip | 
 
-1.  Test and verify "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) endpoint's IP [API](https://en.wikipedia.org/wiki/Application_programming_interface)  with this [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0) or copy/paste below in a terminal.
+1.  Test and verify "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) public endpoint IP [API](https://en.wikipedia.org/wiki/Application_programming_interface)  with this [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0) or copy/paste below in a terminal.
 
 
 * `time curl -s http://ident.me/.json | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['address'])"`
