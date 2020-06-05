@@ -46,11 +46,11 @@ Search: blockDotOnion
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
 
-| Status | Active | Failover | IP API Endpoint | JSON | WGET| 
+| Status | Active | IP API Endpoint | Failover | JSON | WGET| 
 | --- | --- | --- |--- | --- | --- |
-| :red_circle: | No | | http://ident.me/.json | No |
-| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L70) | | https://check.torproject.org/api/ip | Yes |
-| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L78) | https://ifconfig.me | | | Yes |
+| :red_circle: | No | http://ident.me/.json | | No |
+| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L70) | https://check.torproject.org/api/ip | | Yes |
+| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L78) | | https://ifconfig.me | | Yes |
 
 1.  Test and verify "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) public endpoint IP [API](https://en.wikipedia.org/wiki/Application_programming_interface)  with this [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0) or copy/paste below in a terminal.
 
