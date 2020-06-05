@@ -56,7 +56,7 @@ Search: blockDotOnion
 
 3. Try unloading [AppArmor](https://help.ubuntu.com/community/AppArmor) profiles.  `sudo aa-teardown`
 
-4. Try purging and re-install _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
+4. Try purging and re-installing _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
 
 5. Try hosting your own simple [Public IP API service](https://github.com/rdegges/ipify-api).
 
