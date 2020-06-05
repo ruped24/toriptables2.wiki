@@ -46,11 +46,18 @@ Search: blockDotOnion
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
 
+| Status | IP API Endpoint |
+| --- | --- |
+| :red_circle: | http://ident.me/.json | 
+| :green_circle: | https://check.torproject.org/api/ip | 
+
 1.  Test and verify "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) endpoint's IP [API](https://en.wikipedia.org/wiki/Application_programming_interface)  with this [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0) or copy/paste below in a terminal.
 
-:red_circle: `time curl -s http://ident.me/.json | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['address'])"`
 
-:green_circle: `time curl -s https://check.torproject.org/api/ip | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
+* `time curl -s http://ident.me/.json | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['address'])"`
+
+* `time curl -s https://check.torproject.org/api/ip | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
+
 
 2.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2). **Updated Saturday 30 May 2020, 3:58 PM UTC**.
 
