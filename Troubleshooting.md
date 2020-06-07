@@ -62,7 +62,7 @@ Search: blockDotOnion
 
 2.  Download the latest update of [toriptables2](https://github.com/ruped24/toriptables2). **Updated Saturday 30 May 2020, 3:58 PM UTC**.
 
-3. Try unloading [AppArmor](https://help.ubuntu.com/community/AppArmor) profiles.  `sudo aa-teardown`
+3. Try unloading [AppArmor](https://help.ubuntu.com/community/AppArmor) profiles. Apparmor is preventing _tor_ from starting. [**sudo aa-teardown**](https://manpages.debian.org/testing/apparmor/aa-teardown.8.en.html).
 
 4. Try purging and re-installing _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
 
