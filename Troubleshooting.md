@@ -48,7 +48,6 @@ Search: blockDotOnion
 
 | Status | Active | IP API Endpoint | Failover | JSON | WGET| 
 | --- | --- | --- |--- | --- | --- |
-| :red_circle: | No | http://ident.me/.json | | No |
 | :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L70) | https://check.torproject.org/api/ip | | Yes |
 | :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L78) | | https://ifconfig.me | | Yes |
 
