@@ -57,7 +57,7 @@ Search: blockDotOnion
 * `time curl -s https://check.torproject.org/api/ip | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
 
 
-2.  Download the latest update of [toriptables2](https://github.com/ruped24/toriptables2). **Updated Saturday 30 May 2020, 3:58 PM UTC**.
+2.  Download the latest update of [toriptables2](https://github.com/ruped24/toriptables2). **Updated Wednesday 22 July 2020, 7:21 PM UTC**.
 
 3. Try unloading [AppArmor](https://help.ubuntu.com/community/AppArmor) profiles. Apparmor is preventing _tor_ from starting. [**sudo aa-teardown**](https://manpages.debian.org/testing/apparmor/aa-teardown.8.en.html).
 
