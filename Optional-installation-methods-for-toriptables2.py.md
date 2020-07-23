@@ -16,14 +16,16 @@
 1. `sudo toriptables2.py -h`
 
 ```
-usage: toriptables2.py [-h] [-l] [-f]
+usage: toriptables2.py [-h] [-l] [-f] [-r] [-i]
 
 Tor Iptables script for loading and unloading iptables rules
 
 optional arguments:
-  -h, --help   show this help message and exit
-  -l, --load   This option will load tor iptables rules
-  -f, --flush  This option flushes the iptables rules to default
+  -h, --help     show this help message and exit
+  -l, --load     This option will load tor iptables rules
+  -f, --flush    This option flushes the iptables rules to default
+  -r, --refresh  This option will change the circuit and gives new IP
+  -i, --ip       This option will output the current public IP address
 ```
 
 ### Executing toriptables2 module as a script:
@@ -41,14 +43,16 @@ optional arguments:
 1. `sudo python -m toriptables2 -h`
 
 ```
-usage: toriptables2.py [-h] [-l] [-f]
+usage: toriptables2.py [-h] [-l] [-f] [-r] [-i]
 
 Tor Iptables script for loading and unloading iptables rules
 
 optional arguments:
-  -h, --help   show this help message and exit
-  -l, --load   This option will load tor iptables rules
-  -f, --flush  This option flushes the iptables rules to default
+  -h, --help     show this help message and exit
+  -l, --load     This option will load tor iptables rules
+  -f, --flush    This option flushes the iptables rules to default
+  -r, --refresh  This option will change the circuit and gives new IP
+  -i, --ip       This option will output the current public IP address
 ```
 ```
 ┌─[mint@mint]─[~]
