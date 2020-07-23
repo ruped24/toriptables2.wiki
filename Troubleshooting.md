@@ -57,7 +57,7 @@ Search: blockDotOnion
 * `time curl -s https://check.torproject.org/api/ip | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
 
 
-2.  Download the latest update of [toriptables2](https://github.com/ruped24/toriptables2). **Updated Wednesday 22 July 2020, 12:14 PM UTC**.
+2.  Download the latest update of [toriptables2](https://github.com/ruped24/toriptables2). **Updated Thursday 23 July 2020, 1:34 AM UTC**.
 
 3. Try unloading [AppArmor](https://help.ubuntu.com/community/AppArmor) profiles. Apparmor is preventing _tor_ from starting. [**sudo aa-teardown**](https://manpages.debian.org/testing/apparmor/aa-teardown.8.en.html).
 
@@ -134,7 +134,7 @@ As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is les
 
 >  Can we change the time of the loop [?] Still waiting for IP address...
 
- Yes. Change the [sleep](https://github.com/ruped24/toriptables2/blob/a9a8d4fcd05d831e43e4c4e39e63bccc569b049d/toriptables2.py#L108) time. The default is 5 seconds.
+ Yes. Change the [sleep](https://github.com/ruped24/toriptables2/blob/932e9410d1b98410fcb361c43a529a78f3ba785c/toriptables2.py#L108) time. The default is 5 seconds.
 
 > Is Tor Really Anonymous?
 
