@@ -55,12 +55,12 @@ optional arguments:
   -i, --ip       This option will output the current public IP address
 ```
 ```
-┌─[mint@mint]─[~]
+┌─[kali@kali]─[~]
 └──╼1 (00:03:16) >> sudo python -m toriptables2 -l
  [+] Anonymizer status [ON]
  [*] Getting public IP, please wait...
  [+] Your IP is 185.38.14.171
-┌─[mint@mint]─[~]
+┌─[kali@kali]─[~]
 └──╼2 (00:03:39) >>
 ```
 
