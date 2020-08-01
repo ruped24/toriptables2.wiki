@@ -51,13 +51,13 @@ Search: blockDotOnion
 | :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L70) | https://check.torproject.org/api/ip | | Yes |
 | :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L78) | | https://ifconfig.me | | Yes |
 
-1.  Test "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) public endpoint IP [API](https://en.wikipedia.org/wiki/Application_programming_interface)  with this [script](https://gist.github.com/ruped24/a3db44c49f1da82ad4adeb48de6aaea0) or copy/paste below in a terminal.
+1.  Test "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) public endpoint IP [API](https://en.wikipedia.org/wiki/Application_programming_interface). `toriptables2.py --ip` or copy/paste below in a terminal.
 
 
 * `time curl -s https://check.torproject.org/api/ip | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
 
 
-2.  Download the latest update of [toriptables2](https://github.com/ruped24/toriptables2). **Updated Thursday 23 July 2020, 1:34 AM UTC**.
+2.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2). **Updated Thursday 23 July 2020, 1:34 AM UTC**.
 
 3. Try unloading [AppArmor](https://help.ubuntu.com/community/AppArmor) profiles. Apparmor is preventing _tor_ from starting. [**sudo aa-teardown**](https://manpages.debian.org/testing/apparmor/aa-teardown.8.en.html).
 
