@@ -163,7 +163,7 @@ MaxCircuitDirtiness 60
 ## Every NUM seconds consider whether to build a new circuit
 NewCircuitPeriod 60
 ```
-Send Tor's daemon process a SIGHUP `sudo kill -HUP $(pidof tor)` to reload the configuration.
+Run `sudo toriptables2.py --refresh` to reload the configuration.
 
 - [x] **Trust, but verify.**
 
