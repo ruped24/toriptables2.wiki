@@ -2,7 +2,7 @@
 ### Git Clone:
 [Kali Linux](https://drive.google.com/file/d/0B79r4wTVj-CZVy10Ujg5Vjl5WFk/view) one-liner, copy/paste.
 
-`sudo apt-get update && sudo apt-get install tor && sudo systemctl enable tor && sudo systemctl start tor && git clone https://github.com/ruped24/toriptables2 && cd toriptables2 && sudo mv toriptables2.py /usr/local/bin/ && cd - && rm -rf toriptables2  && sudo toriptables2.py`
+`sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor && sudo systemctl start tor && git clone https://github.com/ruped24/toriptables2 && cd toriptables2 && sudo mv toriptables2.py /usr/local/bin/ && cd - && rm -rf toriptables2  && sudo toriptables2.py`
 
 ## [Installation after downloading](https://www.youtube.com/watch?v=3mEpnzY5ZZo)
 
