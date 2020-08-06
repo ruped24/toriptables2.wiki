@@ -1,6 +1,6 @@
 
 ### Git Clone:
- * Oneliner Copy/paste
+ ![#0edb0e](https://placehold.it/15/0edb0e/000000?text=+) Kali Linux one-liner copy/paste.
 
 `sudo apt-get update && sudo apt-get install tor && sudo systemctl enable tor && sudo systemctl start tor && git clone https://github.com/ruped24/toriptables2 && cd toriptables2 && sudo mv toriptables2.py /usr/local/bin/ && cd - && rm -rf toriptables2  && sudo toriptables2.py`
 
