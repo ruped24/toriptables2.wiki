@@ -1,10 +1,10 @@
 
-### [Git Clone](https://drive.google.com/file/d/1SUePaeZeQPHUHR615RG3aOpdjkWCs8pr/view?usp=sharing):
+## [Git Clone](https://drive.google.com/file/d/1SUePaeZeQPHUHR615RG3aOpdjkWCs8pr/view?usp=sharing):
 kali Linux one-liner.
 
 `sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor && sudo systemctl start tor && git clone https://github.com/ruped24/toriptables2 && cd toriptables2 && sudo mv toriptables2.py /usr/local/bin/ && cd - && rm -rf toriptables2  && sudo toriptables2.py`
 
-## [Installation after downloading](https://www.youtube.com/watch?v=3mEpnzY5ZZo):
+## [Wget download installation](https://www.youtube.com/watch?v=3mEpnzY5ZZo):
 
 ### Executing toriptables2.py as a standalone executable
 
