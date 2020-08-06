@@ -3,9 +3,9 @@
 
 `sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor && sudo systemctl start tor && git clone https://github.com/ruped24/toriptables2 && cd toriptables2 && sudo mv toriptables2.py /usr/local/bin/ && cd - && rm -rf toriptables2  && sudo toriptables2.py`
 
-## [Installation after downloading](https://www.youtube.com/watch?v=3mEpnzY5ZZo)
+## [Installation after downloading](https://www.youtube.com/watch?v=3mEpnzY5ZZo):
 
-### Executing toriptables2.py as a standalone executable:
+### Executing toriptables2.py as a standalone executable
 
 1. `sudo cp -var toriptables2.py /usr/local/bin/`
 
@@ -32,7 +32,7 @@ optional arguments:
   -i, --ip       This option will output the current public IP address
 ```
 
-### Executing toriptables2 module as a script:
+### Executing toriptables2 module as a script
 
 1. `sudo cp -var toriptables2.py /usr/local/lib/python2.7/dist-packages/`
 
