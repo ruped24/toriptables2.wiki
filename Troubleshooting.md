@@ -165,7 +165,7 @@ NewCircuitPeriod 60
 ```
 Run `sudo toriptables2.py --refresh` to reload the configuration.
 
-- [x] **Trust, but verify.**
+**Trust, but verify.**
 
 
 
