@@ -116,7 +116,7 @@ Maybe in the future, but as for now, time is my enemy.
 
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) **at the OS level**. Copy/Paste below. 
 
-:ballot_box_with_check: **_Preferred method_**
+:black_medium_small_square: **_Preferred method_**
 
 1.  `sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1`
 
