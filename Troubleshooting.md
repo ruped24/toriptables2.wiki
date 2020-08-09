@@ -2,7 +2,7 @@
 - Note: Tor over IPv6 is less anonymous than Tor over IPv4.
 ```
 ***
-
+### Firefox Privacy Add-ons and Hardening
 <details><summary>Expand for FireFox Add-ons and Troubleshooting</summary>
 
 <br>
