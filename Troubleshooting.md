@@ -75,7 +75,7 @@ Search: blockDotOnion
 ***
 ### Distro Specific Fix:
 
-<details><summary>Expand Distro Specific Fix</summary>
+<details><summary>Expand for Distro Specific Fix</summary>
 <br>
 
 | Distro | [Tor User ID](https://github.com/ruped24/toriptables2/blob/master/toriptables2.py#L31) |[DNSPort](https://github.com/ruped24/toriptables2/blob/f06f5622f4cc2aaf54dba4c3ecea11a8ebdca980/toriptables2.py#L26)|
