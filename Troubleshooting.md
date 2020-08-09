@@ -9,6 +9,8 @@
 
 <details><summary>Expand for FireFox DotOnion issuses</summary>
 
+<br>
+
 ![#ffff00](https://placehold.it/15/ffff00/000000?text=+)
  **Firefox Release  45.0 March 8, 2016:**
 
