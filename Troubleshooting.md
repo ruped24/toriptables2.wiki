@@ -7,6 +7,8 @@
 ### [Firefox configuration hardening](https://github.com/pyllyukko/user.js#userjs)
 ***
 
+<details><summary>Expand for FireFox DotOnion issuses</summary>
+
 ![#ffff00](https://placehold.it/15/ffff00/000000?text=+)
  **Firefox Release  45.0 March 8, 2016:**
 
@@ -33,6 +35,8 @@ Search: blockDotOnion
 **[Change to: false](https://drive.google.com/open?id=0B79r4wTVj-CZSkZieEVCWUtKRVE)**
 
 `network.dns.blockDotOnion user set  boolean false`
+
+</details>
 
 ***
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **Error: Getting public IP**
