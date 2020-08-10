@@ -23,10 +23,13 @@ sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor 
 
 ## [Wget download installation](https://www.youtube.com/watch?v=3mEpnzY5ZZo):
 
-<details><summary>Expand for wget command</summary>
-<br>
+<details><summary>Expand for wget commands</summary>
 
-wget https://raw.githubusercontent.com/ruped24/toriptables2/master/toriptables2.py
+1. `apt-get update`
+
+1. `apt-get install tor`
+
+1. `wget` https://raw.githubusercontent.com/ruped24/toriptables2/master/toriptables2.py
 
 </details>
 
