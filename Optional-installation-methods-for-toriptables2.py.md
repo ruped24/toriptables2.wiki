@@ -31,8 +31,6 @@ sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor 
 
 1. `wget` https://raw.githubusercontent.com/ruped24/toriptables2/master/toriptables2.py
 
-1. `sudo python toriptables.py -l`
-
 </details>
 
 ### Executing toriptables2.py as a standalone executable
