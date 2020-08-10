@@ -23,7 +23,7 @@ sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor 
 
 ## [Wget download installation](https://www.youtube.com/watch?v=3mEpnzY5ZZo):
 
-<details><summary>Expand for wget commands</summary>
+<details><summary>Expand for wget download commands</summary>
 
 1. `sudo apt-get update`
 
