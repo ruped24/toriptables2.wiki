@@ -1,5 +1,18 @@
 
 ## [Git clone installation](https://drive.google.com/file/d/1SUePaeZeQPHUHR615RG3aOpdjkWCs8pr/view?usp=sharing):
+<details><summary>Expand git clone commands</summary>
+<br>
+
+1. `sudo apt install tor`
+1. `sudo systemctl enable tor`
+1. `sudo systemctl start tor`
+1. `git clone https://github.com/ruped24/toriptables2`
+1. `cd toriptables2/`
+1. `sudo mv toriptables2.py /usr/local/bin/`
+1. `cd -`
+
+</details>
+
 **kali Linux one-liner**
 
 ```bash
