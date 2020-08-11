@@ -5,7 +5,7 @@
 
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **Error: Getting public IP**
 
-`Still waiting for IP address`... is stuck in a loop and gets an IP after 12 retries -- 1 minute.
+`Still waiting for IP address`... is stuck in a loop and gets an IP after 12 retries.
 
 `[!] Can't get public ip address!`
 
