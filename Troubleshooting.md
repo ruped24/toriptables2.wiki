@@ -158,7 +158,12 @@ As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is les
 You can give this [VPN Gate](https://github.com/ruped24/autovpn2) client script a try. Your mileage may vary.
 
 ***
+
 ### Advance tweaks:
+
+<details>
+<summary>Expand for Advance tweaks</summary>
+<br>
 
 To configure Tor's circuitry to automatically change your IP address every 60 seconds.
 
@@ -179,6 +184,7 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 
 **Trust, but verify.**
 
+</details>
 
 
 
