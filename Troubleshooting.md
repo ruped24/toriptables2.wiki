@@ -2,45 +2,7 @@
 - Note: Tor over IPv6 is less anonymous than Tor over IPv4.
 ```
 ***
-### Firefox Privacy Add-ons and Hardening
-<details><summary>Expand for FireFox Add-ons and Troubleshooting</summary>
 
-<br>
-
-[Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons)
-
-[Firefox configuration hardening](https://github.com/pyllyukko/user.js#userjs)
-
-![#ffff00](https://placehold.it/15/ffff00/000000?text=+)
- **Firefox Release  45.0 March 8, 2016:**
-
-Introduce a [new](https://www.mozilla.org/en-US/firefox/45.0/releasenotes/) preference (network.dns.blockDotOnion) to allow blocking .onion at the DNS level.
-
-The new "feature" is _enabled_ by default to block .onion addresses.
-
-**Browser Error:**
-
-"Hmm. We're having trouble finding that site." 
-
-"We can't connect to server at abcdevwxyz.onion"
-
-**The Browser Fix:**
-
-`about:config`
-
-Search: blockDotOnion
-
-**Change from: true**
-
-`network.dns.blockDotOnion user set   boolean  true`
-
-**[Change to: false](https://drive.google.com/open?id=0B79r4wTVj-CZSkZieEVCWUtKRVE)**
-
-`network.dns.blockDotOnion user set  boolean false`
-
-</details>
-
-***
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **Error: Getting public IP**
 
 `Still waiting for IP address`... is stuck in a loop and gets an IP after 12 retries -- 1 minute.
@@ -158,7 +120,6 @@ As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is les
 You can give this [VPN Gate](https://github.com/ruped24/autovpn2) client script a try. Your mileage may vary.
 
 ***
-
 ### Advance tweaks:
 
 <details>
@@ -186,6 +147,43 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 
 </details>
 
----
+***
+### Firefox Privacy Add-ons and Hardening
+<details><summary>Expand for FireFox Add-ons and Troubleshooting</summary>
 
+<br>
 
+[Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons)
+
+[Firefox configuration hardening](https://github.com/pyllyukko/user.js#userjs)
+
+![#ffff00](https://placehold.it/15/ffff00/000000?text=+)
+ **Firefox Release  45.0 March 8, 2016:**
+
+Introduce a [new](https://www.mozilla.org/en-US/firefox/45.0/releasenotes/) preference (network.dns.blockDotOnion) to allow blocking .onion at the DNS level.
+
+The new "feature" is _enabled_ by default to block .onion addresses.
+
+**Browser Error:**
+
+"Hmm. We're having trouble finding that site." 
+
+"We can't connect to server at abcdevwxyz.onion"
+
+**The Browser Fix:**
+
+`about:config`
+
+Search: blockDotOnion
+
+**Change from: true**
+
+`network.dns.blockDotOnion user set   boolean  true`
+
+**[Change to: false](https://drive.google.com/open?id=0B79r4wTVj-CZSkZieEVCWUtKRVE)**
+
+`network.dns.blockDotOnion user set  boolean false`
+
+</details>
+
+***
