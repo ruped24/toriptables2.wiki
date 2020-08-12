@@ -5,7 +5,7 @@
 
 ### Getting public IP:
 
-`Still waiting for IP address`... is stuck in a loop and gets an IP after 11 retries.
+`Still waiting for IP address`
 
 `[!] Can't get public ip address!`
 
