@@ -5,7 +5,7 @@
 
 ### Getting public IP:
 
-`Still waiting for IP address`
+`Still waiting for IP address...`
 
 `[!] Can't get public ip address!`
 
