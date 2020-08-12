@@ -91,11 +91,13 @@ Maybe in the future, but as for now, time is my enemy.
 
 :black_medium_small_square: Preferred method copy/paste below.
 
-1.  `sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1`
+```
+sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
 
-1.  `sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1`
+sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1
 
-1. `sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1`
+sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
+```
 
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
