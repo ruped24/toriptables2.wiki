@@ -13,7 +13,7 @@
 
 </details>
 
-:small_red_triangle_down: kali Linux one-liner
+:small_red_triangle_down: kali Linux one-liner installation
 
 ```bash
 sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor && sudo systemctl start tor && git clone https://github.com/ruped24/toriptables2 && cd toriptables2 && sudo mv toriptables2.py /usr/local/bin/ && cd - && rm -rf toriptables2  && sudo toriptables2.py
