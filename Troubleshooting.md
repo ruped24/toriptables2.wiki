@@ -12,16 +12,18 @@
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
 
+<details><summary>Expand for active IP endpoint and failover in use</summary>
+<br>
+
 | Status | Active | IP API Endpoint | Failover | Method | 
 | --- | --- | --- |--- | --- |
 | :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L70) | https://check.torproject.org/api/ip | | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
 | :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L78) |  https://ifconfig.me |:heavy_check_mark: |  <ul><li>- [ ] cURL</li><li> - [ ] JSON</li><li>- [x] WGET</li></ul> |
 
-1.  Test "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) public endpoint IP [API](https://en.wikipedia.org/wiki/Application_programming_interface).
+</details>
 
-* `toriptables2.py --ip` or copy/paste below in a terminal.
+1.  Test "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) public endpoint IP [API](https://en.wikipedia.org/wiki/Application_programming_interface). `toriptables2.py --ip`
 
-* `time curl -s https://check.torproject.org/api/ip | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
 
 
 2.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2). **Updated Thursday 23 July 2020, 1:34 AM UTC**.
