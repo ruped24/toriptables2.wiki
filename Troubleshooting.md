@@ -91,7 +91,7 @@ Maybe in the future, but as for now, time is my enemy.
 
 :black_medium_small_square: Preferred method copy/paste below.
 
-```
+```bash
 sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
 
 sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1
