@@ -9,8 +9,6 @@
 
 `[!] Can't get public ip address!`
 
-~~Traceback (most recent call last): ... ValueError:  Extra data: line 1 column 7 - line 1 column 14 (char 6 - 13)~~
- 
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
 
