@@ -87,7 +87,7 @@ Maybe in the future, but as for now, time is my enemy.
 
  [► **Disable IPv6 at the OS level**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality)
 
-<details><summary>Expand for disabling OS IPv6 commands</summary>
+<details><summary>Expand for disabling the OS IPv6 commands</summary>
 <br>
 
 Copy/paste below in a terminal.
