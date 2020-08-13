@@ -1,7 +1,6 @@
 
 ## [Git clone installation](https://drive.google.com/file/d/1SUePaeZeQPHUHR615RG3aOpdjkWCs8pr/view?usp=sharing):
 <details><summary>Expand for git clone commands</summary>
-<br>
 
 1. `sudo apt install tor`
 1. `sudo systemctl enable tor`
