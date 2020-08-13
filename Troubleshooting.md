@@ -85,7 +85,7 @@ Maybe in the future, but as for now, time is my enemy.
 
 > **Why do I get an IPv6 Address:**  [Whatismyipaddress](https://whatismyipaddress.com/) shows [my real location](https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/)?
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) **at the OS level** 
+ [► **Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) **at the OS level** 
 
 <details><summary>Expand for disabling IPv6 commands</summary>
 <br>
@@ -99,7 +99,7 @@ sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 ```
 </details>
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) [**Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
+[► **Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
 > Why toriptables2 script doesn't support [IPv6 only](https://2019.www.torproject.org/docs/faq.html.en#IPv6)  host/computer?
 
