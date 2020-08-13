@@ -4,6 +4,8 @@
 ***
 
 ### Getting public IP:
+<details><summary>Expand for IP issues</summary>
+<br>
 
 `Still waiting for IP address...`
 
@@ -31,6 +33,8 @@
 1. Try purging and re-installing _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
 
 1. Try hosting your own simple [Public IP API service](https://github.com/rdegges/ipify-api) using [ipify API](https://www.ipify.org/).
+
+</details>
 
 ***
 ### Distro Specific Fix:
@@ -60,6 +64,9 @@ sudo apt install mate-notification-daemon
 ***
 ### Frequently Asked Questions:
 
+<details><summary>Expand for Frequently Asked Questions</summary>
+
+### FAQ:
 > What about Python3.x compatibility and security going forward?
 
 Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) 64-bit LSB executable using [Nuitka](https://nuitka.net/doc/user-manual.html). 
@@ -120,6 +127,8 @@ As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is les
 > I was looking from a "free" VPN not Tor per se.  Do you know of any?
 
 You can give this [VPN Gate](https://github.com/ruped24/autovpn2) client script a try. Your mileage may vary.
+
+</details>
 
 ***
 ### Advance tweaks:
