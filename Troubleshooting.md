@@ -85,9 +85,9 @@ Maybe in the future, but as for now, time is my enemy.
 
 > **Why do I get an IPv6 Address:**  [Whatismyipaddress](https://whatismyipaddress.com/) shows [my real location](https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/)?
 
- [► **Disable IPv6**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality) **at the OS level** 
+ [► **Disable IPv6 at the OS level**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality)
 
-<details><summary>Expand for disabling IPv6 commands</summary>
+<details><summary>Expand for disabling OS IPv6 commands</summary>
 <br>
 
 Copy/paste below in a terminal.
