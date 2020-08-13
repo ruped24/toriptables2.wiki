@@ -61,9 +61,7 @@ optional arguments:
 
 ### Executing toriptables2 module as a script
 
-<details>
-<summary>Expand for executing toriptables2 module as a script</summary>
-<br>
+<details><summary>Expand for executing toriptables2 module as a script</summary>
 
 1. `sudo cp -var toriptables2.py /usr/local/lib/python2.7/dist-packages/`
 
