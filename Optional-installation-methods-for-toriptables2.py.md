@@ -33,7 +33,7 @@ sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor 
 
 </details>
 
-### Executing toriptables2.py as a standalone executable
+### Executing toriptables2.py as a standalone executable:
 
 1. `sudo cp -var toriptables2.py /usr/local/bin/`
 
@@ -60,7 +60,7 @@ optional arguments:
   -i, --ip       This option will output the current public IP address
 ```
 
-### Executing toriptables2 module as a script
+### Executing toriptables2 module as a script:
 
 <details><summary>Expand for executing toriptables2 module as a script</summary>
 
