@@ -153,9 +153,9 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 
 <br>
 
-![#ffffff](https://via.placeholder.com/15/000000/FFFFFF/?text=+) **[Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons)**
+[► **Excellent Firefox Privacy Add-ons**](https://www.privacytools.io/browsers/#addons)
 
-![#ffffff](https://via.placeholder.com/15/000000/FFFFFF/?text=+) **[Firefox configuration hardening](https://github.com/pyllyukko/user.js#userjs)**
+[► **Firefox configuration hardening**](https://github.com/pyllyukko/user.js#userjs)
 
 ![#ff0000](https://placehold.it/15/ff0000/000000?text=+)
  **Firefox Release  45.0 March 8, 2016:**
