@@ -34,7 +34,7 @@ Possible endpoint issue. Check the endpoint status.
 
 </details>
 
-<details><summary>Expand for possible solution and fix</summary>
+<details><summary>Expand for possible solutions and fix</summary>
 
 1.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
 
