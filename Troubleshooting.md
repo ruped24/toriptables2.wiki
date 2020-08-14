@@ -4,12 +4,13 @@
 <details><summary>Expand for IP issues</summary>
 <br>
 
-`Still waiting for IP address...`
+```
+Still waiting for IP address...
 
-`Still waiting for IP address...`
+Still waiting for IP address...
 
-`[!] Can't get public ip address!`
-
+[!] Can't get public ip address!
+```
 
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
