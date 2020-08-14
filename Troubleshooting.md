@@ -34,6 +34,8 @@ Possible endpoint issue. First check the endpoint status.
 
 </details>
 
+<details><summary>Expand for possible solution and fix</summary>
+
 1.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
 
 1.  Test "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) public endpoint IP [API](https://en.wikipedia.org/wiki/Application_programming_interface). `toriptables2.py --ip`
@@ -43,6 +45,8 @@ Possible endpoint issue. First check the endpoint status.
 1. Try purging and re-installing _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
 
 1. Try hosting your own simple [Public IP API service](https://github.com/rdegges/ipify-api) using [ipify API](https://www.ipify.org/).
+
+</details>
 
 </details>
 
