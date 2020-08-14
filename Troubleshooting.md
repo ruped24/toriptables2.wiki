@@ -9,10 +9,16 @@
 `[!] Can't get public ip address!`
 
 
+
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
 
 Possible endpoint issue. First check the endpoint status.
+<details><summary>Expand for command to test IP endpoint</summary>
 
+
+`time curl -s https://check.torproject.org/api/ip | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
+
+</details>
 
 <details><summary>Expand for active status of IP endpoint and failover in use</summary>
 <br>
