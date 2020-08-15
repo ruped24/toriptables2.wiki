@@ -153,7 +153,7 @@ You can give this [VPN Gate](https://github.com/ruped24/autovpn2) client script 
 
 To configure Tor's circuitry to automatically change your IP address every 60 seconds.
 
-![#0edb0e](https://placehold.it/15/0edb0e/000000?text=+)
+![#0edb0e](https://placehold.it/12/0edb0e/000000?text=+)
  **[Edit](https://drive.google.com/open?id=1mad0IpHFQkND05Up8TJJEIwAQC9gTBxq): Copy/paste and save the following lines below in `/etc/tor/torrc`.**
 
 ```
