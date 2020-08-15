@@ -24,7 +24,7 @@ Possible endpoint issue. Test the active IP endpoint status.
 
 </details>
 
-<details><summary>Expand for display status of IP endpoint and failover in use</summary>
+<details><summary>Expand for status display of IP endpoint and failover in use</summary>
 <br>
 
 | Status | Active | IP API Endpoint | Failover | Method | 
