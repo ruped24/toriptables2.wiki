@@ -18,7 +18,7 @@ Still waiting for IP address...
 
 Possible endpoint issue. Check the endpoint status.
 <details><summary>Expand for command to test IP endpoint status</summary>
-
+<br>
 
 `time curl -s https://check.torproject.org/api/ip | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
 
