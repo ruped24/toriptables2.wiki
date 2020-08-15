@@ -213,5 +213,5 @@ Search: blockDotOnion
 
 ***
 ```diff
-- Note: Tor over IPv6 is less anonymous than Tor over IPv4. See FAQ for details.
+- Note: Tor over IPv6 is less anonymous than Tor over IPv4. See FAQ.
 ```
