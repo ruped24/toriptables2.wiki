@@ -68,7 +68,7 @@ sed -i 's/debian-tor/tor/' toriptables2.py
 sudo systemctl enable tor
 ```
 
-[▹ Notification error](https://wiki.archlinux.org/index.php/Desktop_notifications)
+[► Notification error](https://wiki.archlinux.org/index.php/Desktop_notifications)
 ```bash
 sudo apt install mate-notification-daemon
 ```
