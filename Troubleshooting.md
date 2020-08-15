@@ -29,8 +29,8 @@ Possible endpoint issue. Check the endpoint status.
 
 | Status | Active | IP API Endpoint | Failover | Method | 
 | --- | --- | --- |--- | --- |
-| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L70) | https://check.torproject.org/api/ip | | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
-| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/93d5297682a522da115866965397e9398b51a0a0/toriptables2.py#L78) |  https://ifconfig.me |:heavy_check_mark: |  <ul><li>- [ ] cURL</li><li> - [ ] JSON</li><li>- [x] WGET</li></ul> |
+| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L106) | https://check.torproject.org/api/ip | | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
+| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L114) |  https://ifconfig.me |:heavy_check_mark: |  <ul><li>- [ ] cURL</li><li> - [ ] JSON</li><li>- [x] WGET</li></ul> |
 
 </details>
 
