@@ -181,9 +181,9 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 [► **Firefox configuration hardening**](https://github.com/pyllyukko/user.js#userjs)
 
 ![#ff0000](https://placehold.it/12/ff0000/000000?text=+)
- **Firefox Release  45.0 March 8, 2016:**
+ **[Firefox Release  45.0 March 8, 2016](https://www.mozilla.org/en-US/firefox/45.0/releasenotes/):**
 
-Introduce a [new](https://www.mozilla.org/en-US/firefox/45.0/releasenotes/) preference (network.dns.blockDotOnion) to allow blocking .onion at the DNS level.
+Introduce a new preference (network.dns.blockDotOnion) to allow blocking .onion at the DNS level.
 
 The new "feature" is _enabled_ by default to block .onion addresses.
 
