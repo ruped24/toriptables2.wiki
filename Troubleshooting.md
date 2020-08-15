@@ -16,8 +16,8 @@ Still waiting for IP address...
 
 **The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
 
-Possible endpoint issue. Test the IP endpoint status.
-<details><summary>Expand for command to test the IP endpoint status</summary>
+Possible endpoint issue. Test the active IP endpoint status.
+<details><summary>Expand for command to test the active IP endpoint status</summary>
 <br>
 
 `time curl -s https://check.torproject.org/api/ip | python -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
