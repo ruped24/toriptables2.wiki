@@ -1,6 +1,6 @@
 ***
 
-### Getting public IP:
+### Getting Public IP:
 <details><summary>Expand for IP issues</summary>
 
 * Still waiting for IP address... fail after 11 retries.
@@ -145,10 +145,10 @@ You can give this [VPN Gate](https://github.com/ruped24/autovpn2) client script 
 </details>
 
 ***
-### Advance tweaks:
+### Advance Tweaks:
 
 <details>
-<summary>Expand for Advance tweaks</summary>
+<summary>Expand for Advance Tweaks</summary>
 <br>
 
 To configure Tor's circuitry to automatically change your IP address every 60 seconds.
