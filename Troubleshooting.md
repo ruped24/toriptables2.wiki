@@ -182,7 +182,7 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 
 [► **Firefox configuration hardening**](https://github.com/pyllyukko/user.js#userjs)
 
-<details><summary>Expand for Firefox browser error and fix</summary>
+<details><summary>Expand for Firefox .onion domain error and fix</summary>
 <br>
 
 ![#ff0000](https://placehold.it/12/ff0000/000000?text=+)
