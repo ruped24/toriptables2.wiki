@@ -38,13 +38,23 @@ Possible endpoint issue. Test the active IP endpoint status.
 
 1.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
 
-1.  Test "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) public endpoint IP [API](https://en.wikipedia.org/wiki/Application_programming_interface). `toriptables2.py --ip`
+2.  Test "Getting public IP" [JSON](https://en.wikipedia.org/wiki/JSON) public endpoint IP [API](https://en.wikipedia.org/wiki/Application_programming_interface). 
 
-1. Try unloading [AppArmor](https://help.ubuntu.com/community/AppArmor) profiles. Apparmor is preventing _tor_ from starting. [**sudo aa-teardown**](https://manpages.debian.org/testing/apparmor/aa-teardown.8.en.html).
+<details><summary>Expand for toriptables2 command to test the IP endpoint in use</summary>
+<br>
 
-1. Try purging and re-installing _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
+```bash
+toriptables2.py --ip
+```
+</details>
 
-1. Try hosting your own simple [Public IP API service](https://github.com/rdegges/ipify-api) using [ipify API](https://www.ipify.org/).
+3. Try unloading [AppArmor](https://help.ubuntu.com/community/AppArmor) profiles. Apparmor is preventing _tor_ from starting. 
+
+[► **sudo aa-teardown**](https://manpages.debian.org/testing/apparmor/aa-teardown.8.en.html).
+
+4. Try purging and re-installing _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
+
+5. Try hosting your own simple [Public IP API service](https://github.com/rdegges/ipify-api) using [ipify API](https://www.ipify.org/).
 
 </details>
 
