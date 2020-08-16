@@ -174,7 +174,7 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 
 ***
 ### Firefox Privacy Add-ons and Hardening:
-<details><summary>Expand for FireFox Add-ons and Troubleshooting</summary>
+<details><summary>Expand for Firefox Add-ons and Troubleshooting</summary>
 
 <br>
 
