@@ -64,9 +64,6 @@ Possible endpoint issue. Test the active IP endpoint status.
 ```bash
 sed -i 's/debian-tor/tor/' toriptables2.py
 ```
-```bash
-sudo systemctl enable tor
-```
 
 [► **Desktop notification**](https://wiki.archlinux.org/index.php/Desktop_notifications)
 ```bash
