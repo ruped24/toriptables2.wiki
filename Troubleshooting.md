@@ -104,7 +104,7 @@ Maybe in the future, but as for now, time is my enemy.
 
 [Yes](https://drive.google.com/open?id=1TSVscTjRWtcV_wP8Tsn4YEB9F8SOi35p). Tested on raspberrypi3 4.9.35-v7+ #1014 SMP armv7l GNU/Linux
 
-> **Why do I get an IPv6 Address:**  [Whatismyipaddress](https://whatismyipaddress.com/) shows [my real location](https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/)?
+> **Why do I get an IPv6 Address?**  [Whatismyipaddress](https://whatismyipaddress.com/) shows [my real location](https://www.internetsociety.org/resources/deploy360/2014/privacy-extensions-for-ipv6-slaac/)?
 
  [► **Disable IPv6 at the OS level**](https://wiki.archlinux.org/index.php/IPv6#Disable_functionality)
 
