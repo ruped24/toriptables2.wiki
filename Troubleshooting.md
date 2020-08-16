@@ -57,7 +57,7 @@ Possible endpoint issue. Test the active IP endpoint status.
 <br>
 
 | Distro | [Tor User ID](https://github.com/ruped24/toriptables2/blob/master/toriptables2.py#L31) |[DNSPort](https://github.com/ruped24/toriptables2/blob/f06f5622f4cc2aaf54dba4c3ecea11a8ebdca980/toriptables2.py#L26)|
-| --- | --- | --- |
+| --- | :---: | --- |
 | [Arch](https://wiki.archlinux.org/index.php/tor#Torsocks)  | tor | [5300](https://github.com/ruped24/toriptables2/pull/5/commits/c0a686ef8ee0c7dfa5c1c4afa7830c5a8e44911a) |
 | [Fedora](http://blog.mclemon.io/fedora-getting-tor-and-selinux-to-play-nice) | toranon  |
 
