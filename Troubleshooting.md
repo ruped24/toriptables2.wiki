@@ -1,7 +1,7 @@
 ***
 
 ### Getting Public IP:
-<details><summary>Expand for public IP issues</summary>
+<details><summary>Expand for Public IP issues</summary>
 
 * Still waiting for IP address... fail after 11 retries.
 
