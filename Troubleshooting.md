@@ -98,7 +98,7 @@ A [precompiled x86_64 toriptables2 binary](https://github.com/ruped24/toriptable
 
 > > Ok smart arse, you didn't answer my question -- would there be a version for Python3.x?
 
-Yes. **toriptables3** _is_ on my to-do-list, as for now, time is my enemy. :frowning_face:
+Yes. **toriptables3** _is_ on my to-do-list, as for now, time _is_ my enemy. :frowning_face:
 
 > Will the binary installation over write, collide and or conflict with my standard toriptable2.py install?
 
