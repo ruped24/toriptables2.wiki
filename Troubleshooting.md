@@ -92,11 +92,13 @@ sudo apt install mate-notification-daemon
 
 Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) 64-bit LSB executable using [Nuitka](https://nuitka.net/doc/user-manual.html). 
 
-The created binary executes independent of a Python installation.
+The created binary executes independent of a Python installation. 
+
+A [precompiled x86_64 toriptables2 binary](https://github.com/ruped24/toriptables2/releases/tag/2-2.1) can be found under releases.
 
 > > Ok smart arse, you didn't answer my question -- would there be a version for Python3.x?
 
-Maybe in the future, but as for now, time is my enemy.
+**toriptables3** _is_ on my to-do-list, as for now, time is my enemy.
 
 > I was looking for something that's easy to install that will give anonymity and work on Windows.
 
