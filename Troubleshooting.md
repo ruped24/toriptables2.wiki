@@ -100,7 +100,7 @@ A [precompiled x86_64 toriptables2 binary](https://github.com/ruped24/toriptable
 
 **toriptables3** _is_ on my to-do-list, as for now, time is my enemy. :frowning_face:
 
-> Will the binary installation over write or conflict with my toriptable2.py install?
+> Will the binary installation over write, collide and or conflict with my toriptable2.py install?
 
 No. The binary is executed w/o the _.py_ extension. `sudo toriptables2`  
 
