@@ -98,7 +98,7 @@ A [precompiled x86_64 toriptables2 binary](https://github.com/ruped24/toriptable
 
 > > Ok smart arse, you didn't answer my question -- would there be a version for Python3.x?
 
-Yes. **toriptables3** _is_ on my to-do-list, as for now, time _is_ my enemy. :frowning_face:
+Yes. There _is_ a **[toriptables3](https://github.com/ruped24/toriptables3)** for Python3.8. Tested on Kali 2020.2 Python3.8.2.
 
 > Will the binary installation over write, collide and/or conflict with my standard toriptable2.py install?
 
