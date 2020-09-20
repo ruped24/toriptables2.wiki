@@ -88,7 +88,12 @@ sudo apt install mate-notification-daemon
 <details><summary>Expand for Frequently Asked Questions</summary>
 
 ### FAQ:
-> What about Python3.x compatibility and security going forward?
+
+> How long will you support Python 2.7?? It's pass EOL dude!
+
+Until Kali nuke Python 2.7 support from it's distribution.
+
+> What about security going forward?
 
 Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) 64-bit LSB executable using [Nuitka](https://nuitka.net/doc/user-manual.html). 
 
