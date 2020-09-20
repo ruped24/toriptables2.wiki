@@ -109,7 +109,7 @@ Yes. There _is_ a **[toriptables3](https://github.com/ruped24/toriptables3)** fo
 
 No. The binary is executed w/o the _.py_ extension, `sudo toriptables2`. Trust but verify.
 
-> Which one you use or recommend?
+> Which one you use, prefer and/or recommend, and why?
 
 I prefer the binary, it's a little faster -- in my seat-of-the-pants testing. And best of all, no Python 3.x H3LL. :grinning:  
 
