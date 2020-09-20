@@ -101,9 +101,9 @@ The created binary executes independent of a Python installation.
 
 A [precompiled x86_64 toriptables2 binary](https://github.com/ruped24/toriptables2/releases/tag/2-2.1) can be found under releases.
 
-> > Ok smart arse, you didn't answer my question -- would there be a version for Python3.x?
+> > Ok smart arse, you didn't answer my question -- would there be a version for Python 3.x?
 
-Yes. There _is_ a **[toriptables3](https://github.com/ruped24/toriptables3)** for Python3.8. Tested on Kali 2020.2 Python3.8.2.
+Yes. There _is_ a **[toriptables3](https://github.com/ruped24/toriptables3)** for Python 3.8. Tested on Kali 2020.2 Python 3.8.2.
 
 > Will the binary installation over write, collide and/or conflict with my standard toriptable2.py install?
 
@@ -111,7 +111,7 @@ No. The binary is executed w/o the _.py_ extension, `sudo toriptables2`. Trust b
 
 > Which one you use or recommend?
 
-I prefer the binary, it's a little faster -- in my seat-of-the-pants testing. And best of all, no Python3.x H3LL. :grinning:  
+I prefer the binary, it's a little faster -- in my seat-of-the-pants testing. And best of all, no Python 3.x H3LL. :grinning:  
 
 > I was looking for something that's easy to install that will give anonymity and work on Windows.
 
