@@ -107,9 +107,9 @@ Yes. There _is_ a **[toriptables3](https://github.com/ruped24/toriptables3)** fo
 
 > Will the binary installation over write, collide and/or conflict with my standard toriptable2.py install?
 
-No. In fact, it's easy to install and uninstall. 
+No. In fact, it's easy to install and uninstall. It will happily coexist with any standard _.py_ install. 
 
-The binary is executed w/o the _.py_ extension, `sudo toriptables2`. Trust but verify.
+The binary is executed w/o the _.py_ extension, `sudo toriptables2`. 
 
 > Which one you use, prefer and/or recommend, and why?
 
