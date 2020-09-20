@@ -91,7 +91,7 @@ sudo apt install mate-notification-daemon
 
 > How long will you support Python 2.7?? It's pass EOL dude!
 
-Until Kali nuke Python 2.7 support from it's distribution.
+Until the Kali Gods nuke Python 2.7 support from their distribution.
 
 > What about security going forward?
 
