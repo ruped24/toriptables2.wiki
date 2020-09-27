@@ -34,7 +34,7 @@ Possible endpoint issue. Test the active IP endpoint status.
 
 </details>
 
-<details><summary>Expand for possible solutions and fix to getting public IP issue</summary>
+<details><summary>Expand for possible fix and solutions to getting public IP issue</summary>
 
 1.  Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2).
 
