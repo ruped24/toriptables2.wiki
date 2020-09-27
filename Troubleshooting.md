@@ -57,7 +57,7 @@ toriptables2.py --ip
 [► **sudo service dnsmasq stop**](https://wiki.debian.org/dnsmasq#Local_Caching)
 <details><summary>Expand for the fix or solution</summary>
 
-* See [Distro Specific Fix](https://github.com/ruped24/toriptables2/wiki/Troubleshooting#distro-specific-fix): DNSPort
+* See [Distro Specific Fix](https://github.com/ruped24/toriptables2/wiki/Troubleshooting#distro-specific-fix): [DNSPort](https://github.com/ruped24/toriptables2/pull/5/commits/c0a686ef8ee0c7dfa5c1c4afa7830c5a8e44911a)
 
 * Change _dnsmasq_ listening address: `listen-address=127.0.0.1` to  `listen-address=127.0.1.1`
 
