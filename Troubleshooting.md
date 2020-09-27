@@ -14,7 +14,7 @@ Still waiting for IP address...
 ```
 
 
-**The [Fix](https://github.com/ruped24/toriptables2/commit/c3d1db164c1d59295eaee780c4b9d24683ef161c):**
+**The Fix:**
 
 Possible endpoint issue. Test the active IP endpoint status.
 <details><summary>Expand for command to test the active IP endpoint status</summary>
