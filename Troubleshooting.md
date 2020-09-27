@@ -52,14 +52,14 @@ toriptables2.py --ip
 
 [► **sudo aa-teardown**](https://manpages.debian.org/testing/apparmor/aa-teardown.8.en.html)
 
-4. Dnsmasq is conflicting with Tor's local Dns port address. 
+4. Dnsmasq address is conflicting with Tor's local DNS address. 
 
 [► **sudo service dnsmasq stop**](https://wiki.debian.org/dnsmasq)
 <details><summary>Expand for the fix or solution</summary>
 
 * See [Distro Specific Fix](https://github.com/ruped24/toriptables2/wiki/Troubleshooting#distro-specific-fix): DNSPort
 
-* Change dnsmasq listening address: `listen-address=127.0.0.1` to  `listen-address=127.0.1.1`
+* Change _dnsmasq_ listening address: `listen-address=127.0.0.1` to  `listen-address=127.0.1.1`
 
 </details> 
 
