@@ -55,10 +55,11 @@ toriptables2.py --ip
 4. Dnsmasq is conflicting with Tor's local Dns port. 
 
 [► **sudo service dnsmasq stop**](https://wiki.debian.org/dnsmasq)
-<details><summary>Expand for the fix and solution</summary>
-<br>
+<details><summary>Expand for the fix or solution</summary>
 
-`Change listen-address=127.0.0.1` to  `listen-address=127.0.1.1`
+* See [Distro Specific Fix](https://github.com/ruped24/toriptables2/wiki/Troubleshooting#distro-specific-fix): DNSPort
+
+* `Change listen-address=127.0.0.1` to  `listen-address=127.0.1.1`
 
 </details> 
 
