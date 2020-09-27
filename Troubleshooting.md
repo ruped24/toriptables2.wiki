@@ -54,7 +54,7 @@ toriptables2.py --ip
 
 4. Dnsmasq address is conflicting with Tor's local DNS address. 
 
-[► **sudo service dnsmasq stop**](https://wiki.debian.org/dnsmasq)
+[► **sudo service dnsmasq stop**](https://wiki.debian.org/dnsmasq#Local_Caching)
 <details><summary>Expand for the fix or solution</summary>
 
 * See [Distro Specific Fix](https://github.com/ruped24/toriptables2/wiki/Troubleshooting#distro-specific-fix): DNSPort
