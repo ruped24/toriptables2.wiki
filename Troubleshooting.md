@@ -52,9 +52,19 @@ toriptables2.py --ip
 
 [► **sudo aa-teardown**](https://manpages.debian.org/testing/apparmor/aa-teardown.8.en.html)
 
-4. Try purging and re-installing _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
+4. Dnsmasq is conflicting with Tor's local Dns port. 
 
-5. Try hosting your own simple [Public IP API service](https://github.com/rdegges/ipify-api) using [ipify API](https://www.ipify.org/).
+[► **sudo service dnsmasq stop**](https://wiki.debian.org/dnsmasq)
+<details><summary>Expand for the fix and solution</summary>
+<br>
+
+`Change listen-address=127.0.0.1` to  `listen-address=127.0.1.1`
+
+</details> 
+
+5. Try purging and re-installing _tor_. toriptables2 needs the stock [/etc/tor/torrc](https://github.com/torproject/tor/blob/2e54c80aec5ed4684950f5ef1ba208fcc0b8339c/src/config/torrc.sample.in#L1) to work properly.
+
+6. Try hosting your own simple [Public IP API service](https://github.com/rdegges/ipify-api) using [ipify API](https://www.ipify.org/).
 
 </details>
 
