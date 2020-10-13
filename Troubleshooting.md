@@ -94,7 +94,7 @@ sed -i 's/debian-tor/tor/' toriptables2.py
 <details><summary>Expand for iptables failed to initialize nft</summary>
 <br>
 
-Moving from **nftables**  back to legacy **iptables**:
+Moving from **[nftables](https://wiki.debian.org/nftables)**  back to legacy **iptables**:
 
 `sudo update-alternatives --list iptables`
 ```
