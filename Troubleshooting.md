@@ -89,6 +89,49 @@ sed -i 's/debian-tor/tor/' toriptables2.py
 </details>
 
 ***
+### Iptables Failed to initialize nft:
+
+<details><summary>Expand for iptables failed to initialize nft</summary>
+<br>
+
+Moving from **nftables**  back to legacy **iptables**:
+
+`sudo update-alternatives --list iptables`
+```
+/usr/sbin/iptables-legacy
+/usr/sbin/iptables-nft
+```
+`sudo update-alternatives --config iptables`
+```
+There are 2 choices for the alternative iptables (providing /usr/sbin/iptables).
+
+  Selection    Path                       Priority   Status
+------------------------------------------------------------
+* 0            /usr/sbin/iptables-nft      20        auto mode
+  1            /usr/sbin/iptables-legacy   10        manual mode
+  2            /usr/sbin/iptables-nft      20        manual mode
+```
+Press <enter> to keep the current choice[*], or type selection _number_: **1**
+
+**update-alternatives: using /usr/sbin/iptables-legacy to provide /usr/sbin/iptables (iptables) in manual mode**
+
+`sudo update-alternatives --config iptables`
+
+```
+There are 2 choices for the alternative iptables (providing /usr/sbin/iptables).
+
+  Selection    Path                       Priority   Status
+------------------------------------------------------------
+  0            /usr/sbin/iptables-nft      20        auto mode
+* 1            /usr/sbin/iptables-legacy   10        manual mode
+  2            /usr/sbin/iptables-nft      20        manual mode
+
+Press <enter> to keep the current choice[*], or type selection number: 
+```
+
+</details>
+
+***
 ### Frequently Asked Questions:
 
 <details><summary>Expand for Frequently Asked Questions</summary>
