@@ -98,12 +98,12 @@ Debian Buster uses the nftables framework.
 
 Moving from **[nftables](https://wiki.debian.org/nftables#Reverting_to_legacy_xtables)**  back to legacy **[iptables](https://wiki.nftables.org/wiki-nftables/index.php/Legacy_xtables_tools)**:
 
-`sudo update-alternatives --list iptables`
+* `sudo update-alternatives --list iptables`
 ```
 /usr/sbin/iptables-legacy
 /usr/sbin/iptables-nft
 ```
-`sudo update-alternatives --config iptables`
+* `sudo update-alternatives --config iptables`
 ```
 There are 2 choices for the alternative iptables (providing /usr/sbin/iptables).
 
@@ -117,7 +117,7 @@ There are 2 choices for the alternative iptables (providing /usr/sbin/iptables).
 
 **update-alternatives: using /usr/sbin/iptables-legacy to provide /usr/sbin/iptables (iptables) in manual mode**
 
-`sudo update-alternatives --config iptables`
+* `sudo update-alternatives --config iptables`
 
 ```
 There are 2 choices for the alternative iptables (providing /usr/sbin/iptables).
