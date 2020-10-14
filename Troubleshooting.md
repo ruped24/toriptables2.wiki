@@ -113,7 +113,7 @@ There are 2 choices for the alternative iptables (providing /usr/sbin/iptables).
   1            /usr/sbin/iptables-legacy   10        manual mode
   2            /usr/sbin/iptables-nft      20        manual mode
 ```
-Press <enter> to keep the current choice[*], or type selection _number_: **1**
+`Press <enter> to keep the current choice[*], or type selection number:1`
 
 **update-alternatives: using /usr/sbin/iptables-legacy to provide /usr/sbin/iptables (iptables) in manual mode**
 
