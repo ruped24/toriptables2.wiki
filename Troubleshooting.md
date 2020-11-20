@@ -141,7 +141,7 @@ There are 2 choices for the alternative iptables (providing /usr/sbin/iptables).
 
 > How long will you support Python 2.7?? It's pass EOL dude!
 
-Until the Kali Gods nuke Python 2.7 support from their distribution.
+Until the Kali Gods nuke [Python 2.7](https://www.kali.org/news/python-2-end-of-life/) support from their distribution.
 
 > What about security going forward? I'm in the process of nuking Python 2.7 and all remnant from my machines.
 
