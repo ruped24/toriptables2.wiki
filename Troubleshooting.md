@@ -92,7 +92,7 @@ On Fedora create a SELinux rule
 
 `grep tor /var/log/audit/audit.log | audit2allow -M mytor`
 
-`semodule -i mytor.pp`
+`sudo semodule -i mytor.pp`
 
 </details>
 </details>
