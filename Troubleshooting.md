@@ -85,7 +85,16 @@ toriptables2.py --ip
 ```bash
 sed -i 's/debian-tor/tor/' toriptables2.py
 ```
+On Fedora create a SELinux rule
 
+<details><summary>Expand for Selinux commands</summary>
+<p>
+
+`grep tor /var/log/audit/audit.log | audit2allow -M mytor`
+
+`semodule -i mytor.pp`
+
+</details>
 </details>
 
 ***
