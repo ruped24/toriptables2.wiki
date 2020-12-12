@@ -205,7 +205,7 @@ sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 
 [► **Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
-<details><summary>Expand for Enable IPv6 Privacy Extension</summary>
+<details><summary>Expand for Enable IPv6 Privacy Extension GUI</summary>
 <br>
 
 [► IPv6 Privacy Extension in Linux](https://drive.google.com/file/d/1SjgE289bGr9Eo6d0EwZ_6qiNbywtaxkq/view?usp=sharing) 
