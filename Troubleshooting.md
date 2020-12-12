@@ -172,7 +172,11 @@ The binary is executed w/o the _.py_ extension, `sudo toriptables2`.
 
 > Which one you use, prefer and/or recommend, and why?
 
-I prefer the binary, it's a little faster -- in my seat-of-the-pants testing. And best of all, no Python 3.x H3LL. :grinning:  
+I prefer the binary, it's a little faster -- in my seat-of-the-pants testing. And best of all, no Python 3.x H3LL. :grinning:
+
+> Why toriptables2 doesn't have tons of features like some other anonymizers?
+
+I was written with the Unix philosophy. Do One Thing and Do It Well ([DOTADIW](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)).  
 
 > I was looking for something that's easy to install that will give anonymity and work on Windows.
 
