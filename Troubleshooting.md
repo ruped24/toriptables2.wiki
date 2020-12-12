@@ -205,6 +205,13 @@ sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 
 [► **Enable IPv6 Privacy Extension in Linux**](https://wiki.archlinux.org/index.php/IPv6#Privacy_extensions)
 
+<details><summary>Expand for Enable IPv6 Privacy Extension</summary>
+<br>
+
+[► IPv6 Privacy Extension in Linux](https://drive.google.com/file/d/1SjgE289bGr9Eo6d0EwZ_6qiNbywtaxkq/view?usp=sharing) 
+
+</details>
+
 > Why toriptables2 script doesn't support [IPv6 only](https://2019.www.torproject.org/docs/faq.html.en#IPv6)  host/computer?
 
 As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is less anonymous than Tor over IPv4.
