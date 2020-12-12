@@ -176,7 +176,7 @@ I prefer the binary, it's a little faster -- in my seat-of-the-pants testing. An
 
 > Why toriptables2 doesn't have tons of features like some other anonymizers?
 
-It was written with the Unix philosophy. Do One Thing and Do It Well ([DOTADIW](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)).  
+It was written using the Unix philosophy. Do One Thing and Do It Well ([DOTADIW](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)).  
 
 > I was looking for something that's easy to install that will give anonymity and work on Windows.
 
