@@ -148,7 +148,7 @@ There are 2 choices for the alternative iptables (providing /usr/sbin/iptables).
 
 ### FAQ:
 
-> How long will you support Python 2.7?? It's pass EOL dude!
+> How long will you support Python 2.7?? It's pass [EOL](https://pythonclock.org/) dude!
 
 Until the Kali Gods nuke [Python 2.7](https://www.kali.org/news/python-2-end-of-life/) support from their distribution.
 
