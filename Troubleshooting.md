@@ -278,7 +278,7 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 <details><summary>Expand for Firefox .onion domain error and fix</summary>
 <br>
 
-**[Firefox Release  45.0 March 8, 2016](https://www.mozilla.org/en-US/firefox/45.0/releasenotes/):**
+:warning: **[Firefox Release  45.0 March 8, 2016](https://www.mozilla.org/en-US/firefox/45.0/releasenotes/):**
 
 Introduced a new preference (_network.dns.blockDotOnion_) to allow blocking .onion at the DNS level.
 
