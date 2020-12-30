@@ -230,7 +230,7 @@ As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is les
 
 > Is Tor Really Anonymous?
 
- Well, It depends on who you [ask](http://lmgtfy.com/?q=Is+Tor+Really+Anonymous).
+ Well, It depends on who you [ask](https://www.ask.com/web?o=0&l=dir&qo=homepageSearchBox&q=Is+tor+really+anonymous).
 
 > I was looking for a "free" VPN not Tor per se.  Do you know of any?
 
