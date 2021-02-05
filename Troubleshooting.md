@@ -1,4 +1,10 @@
 ***
+```diff
+- Please Note 02/05/2021: http://check.torproject.org/ is temporarily down or offline.
+```
+
+
+***
 
 ### Getting Public IP:
 <details><summary>Expand for Public IP issues</summary>
