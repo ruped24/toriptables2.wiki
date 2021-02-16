@@ -164,11 +164,13 @@ A [precompiled x86_64 toriptables2 binary](https://github.com/ruped24/toriptable
 
 Yes. There _is_ a **[toriptables3](https://github.com/ruped24/toriptables3)** for Python 3.8. Tested on [Kali 2020.2](https://drive.google.com/file/d/1uhBPftxaqbW2W6IC3CzpT1mqDQ8KQDCE/view) Python 3.8.2.
 
-> Will the binary installation over write, collide and/or conflict with my standard toriptable2.py install?
+Also an **_one-file_** [**precompiled x86_64 toriptables3**](https://github.com/ruped24/toriptables3/releases/tag/v3.0) executable [AppImage](https://appimage.org/) is available.
+
+> Will the binary installation over write, collide and/or conflict with my standard toriptable2.py or toriptables3.py install?
 
 No. In fact, it's easy to install and uninstall. It will happily coexist with any standard _.py_ install. 
 
-The binary is executed w/o the _.py_ extension, `sudo toriptables2`. 
+The binary is executed w/o the _.py_ extension, E.g. `sudo toriptables2` or `sudo toriptables3`. 
 
 > Which one you use, prefer and/or recommend, and why?
 
