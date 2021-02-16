@@ -37,7 +37,11 @@ sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor 
 
 </details>
 
+---
+
 ### Executing toriptables2.py as a standalone executable:
+
+<details><summary>Expand for Executing as a standalone</summary>
 
 1. `sudo cp -var toriptables2.py /usr/local/bin/`
 
@@ -63,6 +67,9 @@ optional arguments:
   -r, --refresh  This option will change the circuit and gives new IP
   -i, --ip       This option will output the current public IP address
 ```
+</details>
+
+---
 
 ### Executing toriptables2 module as a script:
 
@@ -101,6 +108,18 @@ optional arguments:
 ┌─[kali@kali]─[~]
 └──╼2 (00:03:39) >>
 ```
+</details>
+
+---
+
+### Installing toriptables2 and toriptables3 binaries:
+<details><summary>Expand for Installing toriptables2 and toriptables3 binaries</summary>
+<br>
+
+[► **toriptables2 Binary**](https://github.com/ruped24/toriptables2/releases/tag/2-2.1)
+
+[► **toriptables3 AppImage**](https://github.com/ruped24/toriptables3/releases/tag/v3.0)
+
 </details>
 
 ***
