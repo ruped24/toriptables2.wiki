@@ -158,13 +158,13 @@ Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](h
 
 The created binary executes independent of a Python installation. 
 
-A [precompiled x86_64 toriptables2 binary](https://github.com/ruped24/toriptables2/releases/tag/2-2.1) can be found under releases.
+A [**precompiled x86_64 toriptables2** binary](https://github.com/ruped24/toriptables2/releases/tag/2-2.1) can be found under releases.
 
 > > Ok smart arse, you didn't answer my question -- would there be a version for Python 3.x?
 
-Yes. There _is_ a **[toriptables3](https://github.com/ruped24/toriptables3)** for Python 3.8. Tested on [Kali 2020.2](https://drive.google.com/file/d/1uhBPftxaqbW2W6IC3CzpT1mqDQ8KQDCE/view) Python 3.8.2.
+Yes. There _is_ a [toriptables3](https://github.com/ruped24/toriptables3) for Python 3.8. Tested on [Kali 2020.2](https://drive.google.com/file/d/1uhBPftxaqbW2W6IC3CzpT1mqDQ8KQDCE/view) Python 3.8.2.
 
-Also an **_one-file_** [**precompiled x86_64 toriptables3**](https://github.com/ruped24/toriptables3/releases/tag/v3.0) executable [AppImage](https://appimage.org/) is available.
+Also an **_one-file_** [**precompiled x86_64 toriptables3**](https://github.com/ruped24/toriptables3/releases/tag/v3.0)  [AppImage](https://appimage.org/) executable is available.
 
 > Will the binary installation over write, collide and/or conflict with my standard toriptable2.py or toriptables3.py install?
 
