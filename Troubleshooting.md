@@ -176,6 +176,8 @@ The binary is executed w/o the _.py_ extension, E.g. `sudo toriptables2` or `sud
 
 I prefer the binary, it's a little faster -- in my seat-of-the-pants testing. And best of all, no Python 3.x H3LL. :grinning:
 
+Use the one you’re comfortable with and what would be appropriate for your environment.
+
 > Why toriptables2 doesn't have tons of features like some other anonymizers?
 
 It was written using the [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy). Do One Thing and Do It Well ([DOTADIW](https://en.wikipedia.org/wiki/Unix_philosophy#Do_One_Thing_and_Do_It_Well)).  
