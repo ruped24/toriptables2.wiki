@@ -41,7 +41,7 @@ sudo apt-get update && sudo apt-get install -y tor && sudo systemctl enable tor 
 
 ### Executing toriptables2.py as a standalone executable:
 
-<details><summary>Expand for Executing as a standalone</summary>
+<details><summary>Expand for Executing toriptables2.py as a standalone executable</summary>
 
 1. `sudo cp -var toriptables2.py /usr/local/bin/`
 
