@@ -1,3 +1,6 @@
+```diff
+- Note toriptables3: Replace toriptables2 with toriptables3.
+```
 ---
 
 ## [Git clone installation](https://drive.google.com/file/d/1SUePaeZeQPHUHR615RG3aOpdjkWCs8pr/view?usp=sharing):
@@ -101,8 +104,3 @@ optional arguments:
 </details>
 
 ***
-
-
-```diff
-- Note toriptables3: Replace toriptables2 with toriptables3.
-```
