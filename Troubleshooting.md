@@ -158,7 +158,7 @@ Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](h
 
 The created binary executes independent of a Python installation. 
 
-A [**precompiled x86_64 toriptables2** binary](https://github.com/ruped24/toriptables2/releases/tag/2-2.1) can be found under releases.
+A [**precompiled x86_64 toriptables2** Binary](https://github.com/ruped24/toriptables2/releases/tag/2-2.1) can be found under releases.
 
 > > Ok smart arse, you didn't answer my question -- would there be a version for Python 3.x?
 
