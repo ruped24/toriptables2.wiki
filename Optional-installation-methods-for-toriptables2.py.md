@@ -1,5 +1,5 @@
 ```diff
-- Note toriptables3: Replace toriptables2 with toriptables3.
+- Note for toriptables3: Replace toriptables2 with toriptables3.
 ```
 ---
 
