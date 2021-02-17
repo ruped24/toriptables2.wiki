@@ -174,7 +174,7 @@ The binaries are executed w/o the _.py_ extension, E.g. `sudo toriptables2` or `
 
 > Which one you use, prefer and/or recommend, and why?
 
-I prefer the toriptables2 binary, it's a little faster -- in my seat-of-the-pants testing. And best of all, no Python 3.x H3LL. :grinning:
+I prefer the toriptables2 binary, it's a little faster and robust -- in my seat-of-the-pants testing. And best of all, no Python 3.x H3LL. :grinning:
 
 Use the one you’re most comfortable with and what would be appropriate for your environment.
 
