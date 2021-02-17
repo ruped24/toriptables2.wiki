@@ -168,13 +168,13 @@ Also an **_one-file_** [**precompiled x86_64 toriptables3**](https://github.com/
 
 > Will the binary installation over write, collide and/or conflict with my standard toriptable2.py or toriptables3.py install?
 
-No. In fact, it's easy to install and uninstall. It will happily coexist with any standard _.py_ install. 
+No. In fact, they are easy to install and uninstall. They will happily coexist with any standard _.py_ installed. 
 
-The binary is executed w/o the _.py_ extension, E.g. `sudo toriptables2` or `sudo toriptables3`. 
+The binaries are executed w/o the _.py_ extension, E.g. `sudo toriptables2` or `sudo toriptables3`. 
 
 > Which one you use, prefer and/or recommend, and why?
 
-I prefer the binary, it's a little faster -- in my seat-of-the-pants testing. And best of all, no Python 3.x H3LL. :grinning:
+I prefer the toriptables2 binary, it's a little faster -- in my seat-of-the-pants testing. And best of all, no Python 3.x H3LL. :grinning:
 
 Use the one you’re comfortable with and what would be appropriate for your environment.
 
