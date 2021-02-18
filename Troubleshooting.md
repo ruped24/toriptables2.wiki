@@ -1,3 +1,5 @@
+[Tor Endpoint](https://www.isitdownrightnow.com/check.torproject.org.html) is down right now.
+
 ***
 
 ### Getting Public IP:
