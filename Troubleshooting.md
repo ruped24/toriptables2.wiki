@@ -1,6 +1,6 @@
 :warning:  **[Tor's Endpoint](https://www.isitdownrightnow.com/check.torproject.org.html) is down right now**. :angry:
 
-A quick _workaround_ is to change the retries from [12](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.   
+A quick _workaround_ is to change the retries from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.   
 
 ***
 
