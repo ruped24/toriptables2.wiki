@@ -3,9 +3,9 @@
 ### Getting Public IP:
 <details><summary>Expand for Public IP issues</summary>
 
-* Still waiting for IP address... fail after 11 retries.
+* Still waiting for IP address... fail after 12 retries.
 
-* Still waiting for IP address... get IP after 11 retries.
+* Still waiting for IP address... get IP after 12 retries.
 
 ```
 Still waiting for IP address...
