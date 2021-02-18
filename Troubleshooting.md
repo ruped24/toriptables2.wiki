@@ -3,9 +3,9 @@
 ### Getting Public IP:
 <details><summary>Expand for Public IP issues</summary>
 
-* Still waiting for IP address... fail after 12 retries.
+* Still waiting for IP address... fail after [12](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) retries.
 
-* Still waiting for IP address... get IP after 12 retries.
+* Still waiting for IP address... get IP after [12](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) retries.
 
 ```
 Still waiting for IP address...
