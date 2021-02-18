@@ -6,7 +6,7 @@
 :100: 
 You can download _this_ **[toriptables2-x86_64.AppImage](https://www.dropbox.com/s/l4krec3xrb3ankn/toriptables2-x86_64.AppImage?dl=0)** - [AppImage](https://appimage.org/) with a new endpoint. 
 
-This solve the current Getting IP address loop problem.
+This solves the current Getting IP address loop problem.
 
 
 ***
