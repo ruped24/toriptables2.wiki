@@ -6,7 +6,7 @@
 :100: 
 [Fixed] You can download _this_ **[toriptables2-x86_64.AppImage](https://www.dropbox.com/s/l4krec3xrb3ankn/toriptables2-x86_64.AppImage?dl=0)** - [AppImage](https://appimage.org/) with the new IP [Endpoint](https://www.ipify.org/). 
 
-One of these options should solve the current Getting IP address loop problem.
+One of these options should solve the current Getting IP address loop problem until https://check.torproject.org/api/ip is back online.
 
 
 ***
