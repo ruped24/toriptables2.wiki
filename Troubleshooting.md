@@ -5,7 +5,7 @@ One of the below solutions should solve the current  Getting public IP, please w
 
 Try one of these until https://check.torproject.org/api/ip is back online.
 
-:100:  [Fixed] Download the latest version of toriptables2.
+:100:  [Fixed] Download the latest version of toriptables2 with the new [Endpoint](https://github.com/ruped24/toriptables2/commit/ec6b2def78b9607141abc5d09890beaa36903feb).
 
 
 :100: [Hack]  A quick _workaround_ is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.   
