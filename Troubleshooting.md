@@ -35,7 +35,7 @@ Possible endpoint issue. Test the active IP endpoint status.
 <details><summary>Expand for command to test the active IP endpoint status</summary>
 <br>
 
-`time curl -s https://check.torproject.org/api/ip | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
+`time curl -s https://api.ipify.org/?format=json | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['ip'])"`
 
 </details>
 
