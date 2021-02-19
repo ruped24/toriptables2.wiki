@@ -1,7 +1,7 @@
 :warning:  **[Tor's Endpoint](https://www.isitdownrightnow.com/check.torproject.org.html) is down right now**. :angry:
 ---
 
-One of the below solution should solve the current Getting IP address loop problem. 
+One of the below solutions should solve the current Getting IP address loop problem. 
 
 Try one of these until https://check.torproject.org/api/ip is back online.
 
