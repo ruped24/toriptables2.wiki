@@ -1,9 +1,7 @@
 :warning:  Check **[Tor's IP Endpoint](https://www.isitdownrightnow.com/check.torproject.org.html) - it may be down**. :angry:
 ---
 
-► Try one of these solutions until https://check.torproject.org/api/ip is back online.
-
-:100:  [[~~Fixed~~](https://github.com/ruped24/toriptables2/commit/ec6b2def78b9607141abc5d09890beaa36903feb)] Download the latest updated version of [toriptables2](https://github.com/ruped24/toriptables2) or [toriptables3](https://github.com/ruped24/toriptables3).
+:100:  [[~~Fixed~~](https://github.com/ruped24/toriptables2/commit/ec6b2def78b9607141abc5d09890beaa36903feb)] Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2) or [toriptables3](https://github.com/ruped24/toriptables3).
 
 
 :100: [Hack]  A quick _workaround_ is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.   
