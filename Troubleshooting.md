@@ -35,8 +35,11 @@ Possible endpoint issue. Test the active IP endpoint status.
 <details><summary>Expand for command to test the active IP endpoint status</summary>
 <br>
 
-`time curl -s https://api.ipify.org/?format=json | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['ip'])"`
+:green_circle: `time curl -s https://api.ipify.org/?format=json | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['ip'])"`
 
+
+:red_circle: `time curl -s https://check.torproject.org/api/ip | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
+ 
 </details>
 
 <details><summary>Expand for status display of IP endpoint and failover in use</summary>
