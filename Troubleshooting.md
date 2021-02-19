@@ -1,13 +1,12 @@
 :warning:  **[Tor's Endpoint](https://www.isitdownrightnow.com/check.torproject.org.html) is down right now**. :angry:
 ---
 
+One of the below solution should solve the current Getting IP address loop problem until https://check.torproject.org/api/ip is back online.
+
 :100: [Hack]  A quick _workaround_ is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.   
 
 :100: 
 [Fixed] You can download _this_ **[toriptables2-x86_64.AppImage](https://www.dropbox.com/s/l4krec3xrb3ankn/toriptables2-x86_64.AppImage?dl=0)** - [AppImage](https://appimage.org/) with the new IP [Endpoint](https://www.ipify.org/). 
-
-One of the above solution should solve the current Getting IP address loop problem until https://check.torproject.org/api/ip is back online.
-
 
 ***
 
