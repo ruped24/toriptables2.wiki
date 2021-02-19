@@ -1,4 +1,4 @@
-:warning:  **[Tor's IP Endpoint](https://www.isitdownrightnow.com/check.torproject.org.html) may be down**. :angry:
+:warning:  Check **[Tor's IP Endpoint](https://www.isitdownrightnow.com/check.torproject.org.html) - it may be down**. :angry:
 ---
 
 Try one of these solutions until https://check.torproject.org/api/ip is back online.
