@@ -1,9 +1,9 @@
 :warning:  **[Tor's Endpoint](https://www.isitdownrightnow.com/check.torproject.org.html) is down right now**. :angry:
 ---
 
-One of the below solutions should solve the current  Getting public IP, please wait... loop problem. 
+Try one of these solutions until https://check.torproject.org/api/ip is back online.
 
-Try one of these until https://check.torproject.org/api/ip is back online.
+One of the below solutions should solve the current  Getting public IP, please wait... loop problem. 
 
 :100:  [Fixed] Download the latest version of toriptables2 or toriptables3 with the new [Endpoint](https://github.com/ruped24/toriptables2/commit/ec6b2def78b9607141abc5d09890beaa36903feb).
 
