@@ -1,4 +1,4 @@
-:warning:  Check **[Tor's IP Endpoint](https://www.isitdownrightnow.com/check.torproject.org.html) - it may be down**. :angry:
+:warning:  Check **[api.ipify.org IP Endpoint](https://api.ipify.org/?format=json) - it may be down**. :angry:
 ---
 
 :100:  [[~~Fixed~~](https://github.com/ruped24/toriptables2/commit/ec6b2def78b9607141abc5d09890beaa36903feb)] Download the latest version of [toriptables2](https://github.com/ruped24/toriptables2) or [toriptables3](https://github.com/ruped24/toriptables3).
@@ -7,7 +7,7 @@
 :100: [Hack]  A quick _workaround_ is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.   
 
 :100: 
-[Fixed] Download _this_ **[toriptables2-x86_64.AppImage](https://www.dropbox.com/s/l4krec3xrb3ankn/toriptables2-x86_64.AppImage?dl=0)** - [AppImage](https://appimage.org/) with the new IP [Endpoint](https://api.ipify.org/?format=json). 
+[Fixed] Download _this_ **[toriptables2-x86_64.AppImage](https://www.dropbox.com/s/l4krec3xrb3ankn/toriptables2-x86_64.AppImage?dl=0)** - [AppImage](https://appimage.org/). 
 
 ***
 
