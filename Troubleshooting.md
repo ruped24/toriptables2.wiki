@@ -25,10 +25,10 @@ Possible endpoint issue. Test the active IP endpoint status.
 <details><summary>Expand for command to test the active IP endpoint status</summary>
 <br>
 
-:green_circle: `time curl -s https://api.ipify.org/?format=json | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['ip'])"`
+:red_circle: `time curl -s https://api.ipify.org/?format=json | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['ip'])"`
 
 
-:red_circle: `time curl -s https://check.torproject.org/api/ip | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
+:green_circle: `time curl -s https://check.torproject.org/api/ip | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
  
 </details>
 
@@ -37,8 +37,8 @@ Possible endpoint issue. Test the active IP endpoint status.
 
 | Status | Active | IP API Endpoint | Failover | Method | 
 | :---: | :---: | --- |:---: | --- |
-| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/ec6b2def78b9607141abc5d09890beaa36903feb/toriptables2.py#L106) | https://api.ipify.org/?format=json |:x: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
-| :red_circle: | [No](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L106) | https://check.torproject.org/api/ip |:x: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
+| :red_circle: | [No](https://github.com/ruped24/toriptables2/blob/ec6b2def78b9607141abc5d09890beaa36903feb/toriptables2.py#L106) | https://api.ipify.org/?format=json |:x: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
+| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L106) | https://check.torproject.org/api/ip |:x: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
 | :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L114) |  https://ifconfig.me |:heavy_check_mark: |  <ul><li>- [ ] cURL</li><li> - [ ] JSON</li><li>- [x] WGET</li></ul> |
 
 </details>
