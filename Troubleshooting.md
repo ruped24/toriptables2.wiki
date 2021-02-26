@@ -21,6 +21,7 @@ Still waiting for IP address...
 [!] Can't get public ip address!
 ```
 
+* Long delays on refreshing ip address or getting ip address.
 
 **The Fix:**
 
