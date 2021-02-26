@@ -1,4 +1,4 @@
-:warning:  Check **[api.ipify.org](https://api.ipify.org/?format=json) IP Endpoint - it may be down**. :angry:
+:warning:  Check **[Tor's](https://check.torproject.org/api/ip) IP Endpoint - it may be down**. :angry:
 ---
 
 :100: [Hack]  A quick _workaround_ is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.   
