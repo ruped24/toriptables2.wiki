@@ -1,5 +1,8 @@
 :warning:  Check **[Tor's](https://check.torproject.org/api/ip) IP Endpoint - it may be down**. :angry:
 ---
+Last updated: Friday Feb 26, 2021 4:08 UTC.
+
+:100: [[Endpoint Update]](https://github.com/ruped24/toriptables2/commit/0fe91114485495fa65dee6dbdf72a4d35af36c13) upgrade to the latest toriptables2 or toriptables3.
 
 :100: [Hack]  A quick _workaround_ is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.   
 
