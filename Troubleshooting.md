@@ -262,7 +262,7 @@ You can give this [VPN Gate](https://github.com/ruped24/autovpn2) client script 
 <summary>Expand for Advance Tweaks</summary>
 <br>
 
-To configure Tor's [circuitry](https://cdn-media-1.freecodecamp.org/images/1*MfOaLBtqjvchvWlqk6Z6Hw.jpeg) to automatically change your IP address every 60 seconds.
+To configure Tor's [circuitry](https://fedora.digitalcommonwealth.org/fedora/objects/commonwealth:4q77fr87x/datastreams/access800/content) to automatically change your IP address every 60 seconds.
 
 **[Edit](https://drive.google.com/open?id=1mad0IpHFQkND05Up8TJJEIwAQC9gTBxq): `/etc/tor/torrc`.** Copy/paste and save.
 
