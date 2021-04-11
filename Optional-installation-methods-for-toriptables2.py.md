@@ -116,7 +116,7 @@ optional arguments:
 <details><summary>Expand for Installing toriptables2 and toriptables3 binaries</summary>
 <br>
 
-[► **toriptables2 Binary**](https://github.com/ruped24/toriptables2/releases/tag/2-2.1)
+[► **toriptables2 AppImage and Binary**](https://github.com/ruped24/toriptables2/releases/tag/2-2.1)
 
 [► **toriptables3 AppImage**](https://github.com/ruped24/toriptables3/releases/tag/v3.0)
 
