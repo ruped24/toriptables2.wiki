@@ -124,7 +124,7 @@ optional arguments:
 
 ***
 
-### Unsupported toriptables2 3thparty Debian package:
+### Unsupported toriptables2 third party Debian package:
 <details><summary>Expand for toriptables2 unsupported 3thparty Debian package</summary>
 <br>
 
