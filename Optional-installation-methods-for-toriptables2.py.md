@@ -128,7 +128,7 @@ optional arguments:
 <details><summary>Expand for toriptables2 unsupported 3thparty Debian package</summary>
 <br>
 
-[► **toriptables2_2.1_all.deb Debian package**](https://repo.vitexsoftware.cz/pool/bionic/main/t/toriptables2/)
+[► **toriptables2_2.1_all.deb Debian package repository**](https://repo.vitexsoftware.cz/pool/bionic/main/t/toriptables2/)
 
 </details>
 
