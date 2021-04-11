@@ -135,5 +135,5 @@ optional arguments:
 ***
 
 ```diff
-! toriptables2 and toriptables3 binaries are now available!
+! toriptables2 and toriptables3 binaries are now available.
 ```
