@@ -286,9 +286,9 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 
 <p>Our example here may be an identity where you want to appear like a Ukrainian dissident — when in reality you’re a soccer Mom from Chicago, IL. By setting up a dedicated machine, with a specific Tor configuration, you can make sure that all of your traffic is routed out of an Ukrainian Exit Node.</p>
 
-<h2>TORRC</h2>
+<h3>Torrc</h3>
 
-<p>The configuration is simple, modify your torrc file to add the follwoing line to ensure Tor will only use Ukraine based exit nodes:</p>
+<p>The configuration is simple, modify your <i><strong>torrc</strong></i> file to add the follwoing line to ensure Tor will only use Ukraine based exit nodes:</p>
 
 <figure class="code"><div class="highlight"><table><tbody><tr><td class="gutter"><pre class="line-numbers"><span class="line-number">1</span>
 <span class="line-number">2</span>
@@ -304,7 +304,7 @@ This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit
 </pre></td><td class="code"><pre><code class=""><span class="line">ExitNodes {ua},{ug},{kp},{ie}</span></code></pre></td></tr></tbody></table></div></figure>
 
 
-<h2>Blacklisting</h2>
+<h3>Blacklisting</h3>
 
 <p>You can also use this as a defensive measure as well. If you’ve believe there is some kind of geo-centric threat in Uganda, you can configure Tor to never use these exit nodes.</p>
 
@@ -320,13 +320,13 @@ This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit
 
 <p>You have the ability to whitelist all node types which is to say you can make sure that your entire Tor circuit only uses a certain country. This is NOT recommended of course. An ideal circuit will cross countries and legal jurisdictions.</p>
 
-<h2>The “??” Country</h2>
+<h3>The “??” Country</h3>
 
 <p>Tor uses Maxmind’s Geo-ip lookup system for this functionality. Some of the versions of their database contain a “??” country code. This is reserved for IPs they either don’t know, or aren’t willing to share. (Tor is making some changes to compensate for this in the future.)</p>
 
 <p>Knowing this can be useful in one of two ways. First, you may think that if you don’t know what country you’re going to be using as a node, then you don’t want to use it. This is probably a legitimate thought without having more information on what causes an IP to have “??”. Second, and more interestingly, some (poorly configured) firewalls will automatically drop connections from certain countries. Admins will say “Screw it, block China. Hacking problem solved!” and ask for a raise. Maxmind is a very popular Geo-ip lookup database and you can imagine that all of the security services built into those fancy enterprise firewalls will most likely be using it if it’s doing geographic lookups. While many of these admins will have policies for how to handle “us”, “cn”, and “de”, I’ve found many have issues with a country code that is “??”. In one case, I’ve found a system that blocks all exit nodes, except those coming from a “??” country. I have not identitied why this mis-configuration occurs, but hopefully someone can leverage this to their advantage.</p>
 
-<h2>List of country codes for Tor</h2>
+<h3>List of country codes for Tor</h3>
 
 <table>
 <thead>
