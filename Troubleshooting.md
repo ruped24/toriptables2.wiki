@@ -297,7 +297,7 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 
 
 <p><strong>Please note that in all of these examples, we must enable StrictNodes.</strong>
-<p><strong>To test the changes, reload Tor's torrc configuration file: <pre>sudo toriptables2.py --refresh</pre></strong>  
+<p><strong>To test the changes, reload Tor's <i>torrc</i> configuration file: <pre>sudo toriptables2.py --refresh</pre></strong>  
 
 This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit:</p>
 
