@@ -296,7 +296,8 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 </span><span class="line">StrictNodes 1</span></code></pre></td></tr></tbody></table></div></figure>
 
 
-<p><strong>Please note that in all of these examples, we must enable StrictNodes.</strong>  
+<p><strong>Please note that in all of these examples, we must enable StrictNodes.</strong>
+<p><strong>To test the changes, reload the torrc config file: <pre>sudo toriptables2 --refresh</pre></strong>  
 
 This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit:</p>
 
