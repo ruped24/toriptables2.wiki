@@ -334,7 +334,7 @@ This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit
 <thead>
 <tr>
 <th align="left"><strong>Country</strong>    </th>
-<th><strong>Abbrev</strong></th>
+<th><strong>Code</strong></th>
 </tr>
 </thead>
 <tbody>
