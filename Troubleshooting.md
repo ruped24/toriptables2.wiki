@@ -328,6 +328,9 @@ This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit
 
 <h3>List of country codes for Tor</h3>
 
+<details><summary>Expand for List of country codes for Tor</summary>
+<br>
+
 <table>
 <thead>
 <tr>
@@ -1572,6 +1575,7 @@ This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit
 
 </div>
 
+</details>
 </details>
 
 ***
