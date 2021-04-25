@@ -322,7 +322,7 @@ This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit
 </pre></td><td class="code"><pre><code class=""><span class="line">ExcludeNodes {us}</span></code></pre></td></tr></tbody></table></div></figure>
 
 
-<p>You have the ability to whitelist all node types which is to say you can make sure that your entire Tor circuit only uses a certain country. This is NOT recommended of course. An ideal circuit will cross countries and legal jurisdictions.</p>
+<p>You have the ability to whitelist all node types which is to say you can make sure that your entire Tor circuit only uses a certain country. This is <strong>NOT</strong> recommended of course. An ideal circuit will cross countries and legal jurisdictions.</p>
 
 </details>
 
