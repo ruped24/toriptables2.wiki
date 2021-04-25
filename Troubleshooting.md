@@ -304,7 +304,7 @@ Reload the new configuration `sudo toriptables2.py --refresh`.
 <figure class="code"><div class="highlight"><table><tbody><tr><td class="gutter"><pre class="line-numbers"><span class="line-number">1</span>
 </pre></td><td class="code"><pre><code class=""><span class="line">ExitNodes {ua},{ug},{kp},{ie}</span></code></pre></td></tr></tbody></table></div></figure>
 
-<p><strong>To test the changes, reload Tor's <i>torrc</i> configuration file:</strong></p> 
+<p><strong>To test the changes, reload Tor's new <i>torrc</i> configuration file:</strong></p> 
 
 <figure class="code"><div class="highlight"><table><tbody>
 </pre></td><td class="code"><pre><code class=""><span class="line">sudo toriptables2.py --refresh</span></code></pre></td></tr></tbody></table></div></figure>
