@@ -27,13 +27,13 @@
 
 * Still waiting for IP address... get IP after [12](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) retries.
 
+* Long delays on refreshing ip address or getting ip address.
+
 ```
 Still waiting for IP address...
 Still waiting for IP address...
 [!] Can't get public ip address!
 ```
-
-* Long delays on refreshing ip address or getting ip address.
 
 **The Fix:**
 
