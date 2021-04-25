@@ -307,7 +307,7 @@ Reload the new configuration `sudo toriptables2.py --refresh`.
 <p><strong>To test the changes, reload Tor's new <i>torrc</i> configuration file:</strong></p> 
 
 <figure class="code"><div class="highlight"><table><tbody>
-</pre></td><td class="code"><pre><code class=""><span class="line">sudo toriptables2.py --refresh</span></code></pre></td></tr></tbody></table></div></figure>
+</pre></td><td class="code"><pre><code class=""><span class="line">sudo toriptables2.py --load</span></code></pre></td></tr></tbody></table></div></figure>
 
 ***
 
