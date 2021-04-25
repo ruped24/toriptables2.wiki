@@ -286,7 +286,7 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 
 <p>Our example here may be an identity where you want to appear like a Ukrainian dissident — when in reality you’re a soccer Mom from Chicago, IL. By setting up a dedicated machine, with a specific Tor configuration, you can make sure that all of your traffic is routed out of an Ukrainian Exit Node.</p>
 
-<h3>Torrc</h3>
+<h3>Torrc:</h3>
 
 <p>The configuration is simple, modify your  <a href="https://drive.google.com/file/d/106fIyBh0G3i72_z-tkYNwkdNwUPu-QOn/view?usp=sharing"><i><strong>torrc</strong></i></a> file to add the follwoing line to ensure Tor will only use Ukraine based exit nodes:</p>
 
@@ -306,7 +306,7 @@ This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit
 </pre></td><td class="code"><pre><code class=""><span class="line">ExitNodes {ua},{ug},{kp},{ie}</span></code></pre></td></tr></tbody></table></div></figure>
 
 
-<h3>Blacklisting</h3>
+<h3>Blacklisting:</h3>
 
 <p>You can also use this as a defensive measure as well. If you’ve believe there is some kind of geo-centric threat in Uganda, you can configure Tor to never use these exit nodes.</p>
 
@@ -322,7 +322,7 @@ This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit
 
 <p>You have the ability to whitelist all node types which is to say you can make sure that your entire Tor circuit only uses a certain country. This is NOT recommended of course. An ideal circuit will cross countries and legal jurisdictions.</p>
 
-<h3>The “??” Country</h3>
+<h3>The “??” Country:</h3>
 
 <p>Tor uses Maxmind’s Geo-ip lookup system for this functionality. Some of the versions of their database contain a “??” country code. This is reserved for IPs they either don’t know, or aren’t willing to share. (Tor is making some changes to compensate for this in the future.)</p>
 
