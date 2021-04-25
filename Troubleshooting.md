@@ -1,10 +1,19 @@
 :warning:  Check **[Tor's](https://check.torproject.org/api/ip) IP Endpoint - it may be down**. :angry:
 ---
+<details><summary>Expand for Dashboard</summary>
+<br>
+
+| Status | Active | IP API Endpoint | Failover | Method | 
+| :---: | :---: | --- |:---: | --- |
+| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L106) | https://check.torproject.org/api/ip |:x: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
+| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L114) |  https://ifconfig.me |:heavy_check_mark: |  <ul><li>- [ ] cURL</li><li> - [ ] JSON</li><li>- [x] WGET</li></ul> |
+
 <details><summary>Expand for a quick workaround</summary>
 <br>
 
 :100: [Hack]  A quick _workaround_ is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.
 
+</details>
 </details>   
 
 ***
@@ -30,22 +39,8 @@ Possible endpoint issue. Test the active IP endpoint status.
 <details><summary>Expand for command to test the active IP endpoint status</summary>
 <br>
 
-:red_circle: `time curl -s https://api.ipify.org/?format=json | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['ip'])"`
-
-
-:green_circle: `time curl -s https://check.torproject.org/api/ip | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
+`time curl -s https://check.torproject.org/api/ip | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
  
-</details>
-
-<details><summary>Expand for status display of IP endpoint and failover in use</summary>
-<br>
-
-| Status | Active | IP API Endpoint | Failover | Method | 
-| :---: | :---: | --- |:---: | --- |
-| :red_circle: | [No](https://github.com/ruped24/toriptables2/blob/ec6b2def78b9607141abc5d09890beaa36903feb/toriptables2.py#L106) | https://api.ipify.org/?format=json |:x: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
-| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L106) | https://check.torproject.org/api/ip |:x: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
-| :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L114) |  https://ifconfig.me |:heavy_check_mark: |  <ul><li>- [ ] cURL</li><li> - [ ] JSON</li><li>- [x] WGET</li></ul> |
-
 </details>
 
 <details><summary>Expand for possible fix and solutions to getting public IP issue</summary>
