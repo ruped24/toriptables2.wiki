@@ -1,6 +1,6 @@
-:warning:  Check **[Tor's](https://check.torproject.org/api/ip) IP Endpoint - it may be down**. :angry:
+:warning:  Check **Tor's IP Endpoint - it may be down**. :angry:
 ---
-<details><summary>Expand for Dashboard</summary>
+<details><summary>Expand to Check Dashboard</summary>
 <br>
 
 | Status | Active | IP API Endpoint | Failover | Method | 
