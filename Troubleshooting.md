@@ -1,4 +1,4 @@
-:warning:  Check **Tor's IP Endpoint - it may be down**. :angry:
+:warning:  Check **Tor's IP Endpoint**. :angry:
 ---
 <details><summary>Expand to Check Dashboard</summary>
 <br>
