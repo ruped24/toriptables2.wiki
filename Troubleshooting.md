@@ -10,10 +10,10 @@
 
 ***
 
-<details><summary>Expand for a quick workaround</summary>
+<details><summary>Expand for a tweak and workaround</summary>
 <br>
 
-:100: [Hack]  A quick _workaround_ is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.
+:100: [Hack]  A quick tweak and workaround is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.
 
 </details>
 </details>   
