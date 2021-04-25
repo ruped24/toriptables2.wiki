@@ -289,7 +289,7 @@ Reload the new configuration `sudo toriptables2.py --refresh`.
 
 <h3>Torrc:</h3>
 
-<p>The configuration is simple, modify your  <a href="https://drive.google.com/file/d/106fIyBh0G3i72_z-tkYNwkdNwUPu-QOn/view?usp=sharing"><i><strong>torrc</strong></i></a> file to add the follwoing line to ensure Tor will only use Ukraine based exit nodes:</p>
+<p>The configuration is pretty simple, modify your  <a href="https://drive.google.com/file/d/106fIyBh0G3i72_z-tkYNwkdNwUPu-QOn/view?usp=sharing"><i><strong>torrc</strong></i></a> file to add the follwoing line to ensure Tor will only use Ukraine based exit nodes:</p>
 
 <figure class="code"><div class="highlight"><table><tbody><tr><td class="gutter"><pre class="line-numbers"><span class="line-number">1</span>
 <span class="line-number">2</span>
