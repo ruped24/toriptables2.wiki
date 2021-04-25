@@ -302,7 +302,7 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 <p><li><strong>Please backup the original <i>/etc/tor/torrc</i> file.</strong></li>
 <p><li><strong>Please note that in all of these examples, we must enable StrictNodes.</strong></li>
 <br>
-<p><strong>To test the changes, reload Tor's <i>torrc</i> configuration file:</strong> 
+<p>To test the changes, reload Tor's <i>torrc</i> configuration file: 
 
 <figure class="code"><div class="highlight"><table><tbody>
 </pre></td><td class="code"><pre><code class=""><span class="line">sudo toriptables2.py --refresh</span></code></pre></td></tr></tbody></table></div></figure>
