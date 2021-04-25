@@ -274,7 +274,7 @@ MaxCircuitDirtiness 60
 ## Every NUM seconds consider whether to build a new circuit
 NewCircuitPeriod 60
 ```
-Run `sudo toriptables2.py --refresh` to reload the configuration.
+Reload the new configuration `sudo toriptables2.py --refresh`.
 
 </details>
 
