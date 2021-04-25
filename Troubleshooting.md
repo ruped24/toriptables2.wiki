@@ -286,7 +286,7 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 <details><summary>Expand for Set Tor ExitNodes</summary>
 <br>
 
-> <div class="entry-content"><p>Tor has the ability to let you choose which  <strong><a href="https://hackertarget.com/maps/tor-top20-countries.html">exit nodes</a></strong> you’d like to use – either by name, fingerprint, or country code. If you have a trusted list of nodes you’d like to use as a whitelist, you can use that, or if you have a list of nodes on a blacklist, it supports that configuration. But for those of us that are attempting to be someone else, specifically someone from a different country, we can use Tor to not only hide our identity, but make it appear to be from a specific geographic location.</p>
+> <div class="entry-content"><p>Tor has the ability to let you choose which  <strong><a href="https://hackertarget.com/maps/tor-top20-countries.html">ExitNodes</a></strong> you’d like to use – either by name, fingerprint, or country code. If you have a trusted list of nodes you’d like to use as a whitelist, you can use that, or if you have a list of nodes on a blacklist, it supports that configuration. But for those of us that are attempting to be someone else, specifically someone from a different country, we can use Tor to not only hide our identity, but make it appear to be from a specific geographic location.</p>
 
 <p>Our example here may be an identity where you want to appear like a Ukrainian dissident — when in reality you’re a soccer Mom from Chicago, IL. By setting up a dedicated machine, with a specific Tor configuration, you can make sure that all of your traffic is routed out of an Ukrainian Exit Node.</p>
 
