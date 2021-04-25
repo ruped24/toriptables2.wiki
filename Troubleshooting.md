@@ -315,7 +315,9 @@ Reload the new configuration `sudo toriptables2.py --refresh`.
 
 <details><summary>Expand for Blacklisting</summary>
 <br>
-<p>You can also use this as a defensive measure as well. If you’ve believe there is some kind of geo-centric threat in Uganda, you can configure Tor to never use these exit nodes.</p>
+<p>You can also use this as a defensive measure as well.</p> 
+
+<p>If you believe there is some kind of geo-centric threat in Uganda, you can configure Tor to never use these exit nodes.</p>
 
 <figure class="code"><div class="highlight"><table><tbody><tr><td class="gutter"><pre class="line-numbers"><span class="line-number">1</span>
 </pre></td><td class="code"><pre><code class=""><span class="line">ExcludeExitNodes {ua}</span></code></pre></td></tr></tbody></table></div></figure>
@@ -327,7 +329,9 @@ Reload the new configuration `sudo toriptables2.py --refresh`.
 </pre></td><td class="code"><pre><code class=""><span class="line">ExcludeNodes {us}</span></code></pre></td></tr></tbody></table></div></figure>
 
 
-<p>You have the ability to whitelist all node types which is to say you can make sure that your entire Tor circuit only uses a certain country. This is <strong>NOT</strong> recommended of course. An ideal circuit will cross countries and legal jurisdictions.</p>
+<p>You have the ability to whitelist all node types which is to say you can make sure that your entire Tor circuit only uses a certain country.</p> 
+
+<p>This is <strong>NOT</strong> recommended of course. An ideal circuit will cross countries and legal jurisdictions.</p>
 
 </details>
 
