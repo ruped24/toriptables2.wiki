@@ -278,7 +278,7 @@ Run `sudo toriptables2.py --refresh` to reload the configuration.
 </details>
 
 ***
-### Set Tor ExitNodes:
+### Set Tor [ExitNodes](https://hackertarget.com/maps/tor-top20-countries.html):
 <details><summary>Expand for Set Tor ExitNodes</summary>
 <br>
 
