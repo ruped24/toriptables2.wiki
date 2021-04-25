@@ -314,7 +314,7 @@ Reload the new configuration `sudo toriptables2.py --refresh`.
 <h3>Blacklisting:</h3>
 
 <details><summary>Expand for Blacklisting</summary>
-
+<br>
 <p>You can also use this as a defensive measure as well. If you’ve believe there is some kind of geo-centric threat in Uganda, you can configure Tor to never use these exit nodes.</p>
 
 <figure class="code"><div class="highlight"><table><tbody><tr><td class="gutter"><pre class="line-numbers"><span class="line-number">1</span>
@@ -336,7 +336,7 @@ Reload the new configuration `sudo toriptables2.py --refresh`.
 <h3>The "??" Country:</h3>
 
 <details><summary>Expand for The "??" Country</summary>
-
+<br>
 <p>Tor uses Maxmind’s Geo-ip lookup system for this functionality. Some of the versions of their database contain a “??” country code. This is reserved for IPs they either don’t know, or aren’t willing to share. (Tor is making some changes to compensate for this in the future.)</p>
 
 <p>Knowing this can be useful in one of two ways.</p> 
