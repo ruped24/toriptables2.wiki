@@ -109,7 +109,7 @@ On Fedora create a SELinux rule
 </details>
 
 ***
-### Iptables Failed to initialize nft:
+### Iptables Failed to initialize nf_tables:
 
 <details><summary>Expand for iptables failed to initialize nft</summary>
 <br>
