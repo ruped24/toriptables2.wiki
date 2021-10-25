@@ -116,7 +116,7 @@ On Fedora create a SELinux rule
 
  Debian Buster uses the new [nftables](https://wiki.debian.org/nftables#Current_status) framework by default.
 
-Moving from **[nftables](https://wiki.debian.org/nftables#Reverting_to_legacy_xtables)**  back to legacy **[xptables](https://wiki.nftables.org/wiki-nftables/index.php/Legacy_xtables_tools)**:
+Moving from **[nftables](https://wiki.debian.org/nftables#Reverting_to_legacy_xtables)**  back to legacy **[xtables](https://wiki.nftables.org/wiki-nftables/index.php/Legacy_xtables_tools)**:
 
 * `sudo update-alternatives --list iptables`
 ```
