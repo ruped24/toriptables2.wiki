@@ -111,7 +111,7 @@ On Fedora create a SELinux rule
 ***
 ### Iptables Failed to initialize nf_tables:
 
-<details><summary>Expand for iptables failed to initialize nft</summary>
+<details><summary>Expand for iptables failed to initialize nf_tables</summary>
 <br>
 
  Debian Buster uses the new [nftables](https://wiki.debian.org/nftables#Current_status) framework by default.
