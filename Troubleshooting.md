@@ -1360,7 +1360,7 @@ Reload the new configuration `sudo toriptables2.py --refresh`.
 
 <br>
 
-[► **Excellent Firefox Privacy Add-ons**](https://www.privacytools.io/browsers/#addons)
+[► **Excellent Firefox Privacy Add-ons**](https://www.privacytools.io/#browser-addons)
 
 [► **Firefox configuration hardening**](https://github.com/pyllyukko/user.js#userjs)
 
