@@ -302,7 +302,7 @@ Reload the new configuration `sudo toriptables2.py --refresh`.
 <p>This example will use either Ukraine, Uganda, South Korea, or Ireland as an exit:</p>
 
 <figure class="code"><div class="highlight"><table><tbody><tr><td class="gutter"><pre class="line-numbers"><span class="line-number">1</span>
-</pre></td><td class="code"><pre><code class=""><span class="line">ExitNodes {ua},{ug},{kp},{ie}</span></code></pre></td></tr></tbody></table></div></figure>
+</pre></td><td class="code"><pre><code class=""><span class="line">ExitNodes {ua},{ug},{kr},{ie}</span></code></pre></td></tr></tbody></table></div></figure>
 
 <p><strong>To test the changes, reload Tor's new <i>torrc</i> configuration file:</strong></p> 
 
