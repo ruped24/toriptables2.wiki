@@ -1389,7 +1389,7 @@ Search: blockDotOnion
 
 `network.dns.blockDotOnion user set   boolean  true`
 
-**[Change to: false](https://drive.google.com/open?id=0B79r4wTVj-CZSkZieEVCWUtKRVE)**
+**[Change to: false](https://drive.google.com/file/d/0B79r4wTVj-CZSkZieEVCWUtKRVE/view?usp=sharing&resourcekey=0-cXhdclxlKsZTpvPv2P6kdw)**
 
 `network.dns.blockDotOnion user set  boolean false`
 
