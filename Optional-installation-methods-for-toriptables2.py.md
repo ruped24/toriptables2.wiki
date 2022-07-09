@@ -85,7 +85,7 @@ optional arguments:
 
 1. `cd ~`
 
-1. `sudo python -m toriptables2 -h`
+1. `sudo python2 -m toriptables2 -h`
 
 ```
 usage: toriptables2.py [-h] [-l] [-f] [-r] [-i]
@@ -101,7 +101,7 @@ optional arguments:
 ```
 ```
 ┌─[kali@kali]─[~]
-└──╼1 (00:03:16) >> sudo python -m toriptables2 -l
+└──╼1 (00:03:16) >> sudo python2 -m toriptables2 -l
  [+] Anonymizer status [ON]
  [*] Getting public IP, please wait...
  [+] Your IP is 185.38.14.171
