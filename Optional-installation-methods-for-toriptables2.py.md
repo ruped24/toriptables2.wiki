@@ -112,13 +112,11 @@ optional arguments:
 
 ---
 
-### Installing toriptables2 and toriptables3 binaries:
-<details><summary>Expand for Installing toriptables2 and toriptables3 binaries</summary>
+### Installing toriptables2 binary:
+<details><summary>Expand for Installing toriptables2 binary</summary>
 <br>
 
 [► **toriptables2 AppImage and Binary**](https://github.com/ruped24/toriptables2/releases/tag/2-2.1)
-
-[► **toriptables3 AppImage**](https://github.com/ruped24/toriptables3/releases/tag/v3.0)
 
 </details>
 
@@ -136,5 +134,5 @@ optional arguments:
 
 
 ```diff
-! toriptables2 and toriptables3 AppImages are now available.
+! toriptables2 AppImage is now available.
 ```
