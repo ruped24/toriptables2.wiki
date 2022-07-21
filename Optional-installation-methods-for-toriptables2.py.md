@@ -112,8 +112,8 @@ optional arguments:
 
 ---
 
-### Installing toriptables2 binary:
-<details><summary>Expand for Installing toriptables2 binary</summary>
+### Installing toriptables2 AppImage or binary:
+<details><summary>Expand for Installing toriptables2 AppImage or binary</summary>
 <br>
 
 [► **toriptables2 AppImage and Binary**](https://github.com/ruped24/toriptables2/releases/tag/2-2.1)
