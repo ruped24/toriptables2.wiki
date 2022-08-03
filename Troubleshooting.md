@@ -1,4 +1,4 @@
-**Experiencing high latency**!
+**Experiencing high latency!**
 
 :warning:  Check **Tor's IP Endpoint**. :angry:
 
@@ -14,6 +14,8 @@
 
 <details><summary>Expand for a quick tweak and workaround</summary>
 <br>
+
+Test Latency: `time toriptables2.py --ip`
 
 :100: [Hack]  A quick tweak and workaround is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.
 
