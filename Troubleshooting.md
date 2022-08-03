@@ -5,6 +5,8 @@
 <details><summary>Expand To Check Dashboard</summary>
 <br>
 
+Test Latency: `time toriptables2.py --ip`
+
 | Status | Active | IP API Endpoint | Failover | Method | 
 | :---: | :---: | --- |:---: | --- |
 | :green_circle: | [Yes](https://github.com/ruped24/toriptables2/blob/445243868ec73c3186529241ea1312fc856f62d0/toriptables2.py#L106) | https://check.torproject.org/api/ip |:white_check_mark: | <ul><li>- [ ] cURL</li><li> - [x] JSON</li><li>- [ ] WGET</li></ul> |
@@ -14,8 +16,6 @@
 
 <details><summary>Expand for a quick tweak and workaround</summary>
 <br>
-
-Test Latency: `time toriptables2.py --ip`
 
 :100: [Hack]  A quick tweak and workaround is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.
 
