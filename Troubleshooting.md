@@ -1,4 +1,7 @@
+**Experiencing high latency**!
+
 :warning:  Check **Tor's IP Endpoint**. :angry:
+
 ---
 <details><summary>Expand To Check Dashboard</summary>
 <br>
