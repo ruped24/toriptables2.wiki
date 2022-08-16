@@ -1,4 +1,4 @@
-**[Experiencing high latency!](https://gitlab.torproject.org/tpo/tpa/team/-/issues/40842)**
+:stop_sign:  **[Experiencing high latency?](https://gitlab.torproject.org/tpo/tpa/team/-/issues/40842)**
 
 :warning:  Check **Tor's IP Endpoint**. :angry:
 
