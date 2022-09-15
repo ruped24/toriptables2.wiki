@@ -120,7 +120,7 @@ optional arguments:
 
 </details>
 
-***
+
 
 <!--
 ### Unsupported toriptables2 third-party Debian package:
