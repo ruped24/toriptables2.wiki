@@ -41,6 +41,18 @@ Still waiting for IP address...
 ```
 
 **The Fix:**
+Works for Linux Mint:
+
+1. sudo systemctl enable tor
+1. sudo systemctl disable systemd-resolved.service
+1. sudo unlink /etc/resolv.conf
+
+1. sudo vi /etc/resolv.conf
+
+1. Then add to resolv.conf below
+1. nameserver 1.1.1.1 # Your ISP DNS IP
+1. nameserver 127.0.0.1 # Tor's DNS
+
 
 Possible endpoint issue. Test the active IP endpoint status.
 <details><summary>Expand for command to test the active IP endpoint status</summary>
