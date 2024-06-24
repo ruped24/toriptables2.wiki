@@ -41,7 +41,7 @@ Still waiting for IP address...
 ```
 
 **The Fix:**
-Works for Linux Mint:
+Works for Linux Mint
 
 1. sudo systemctl enable tor
 1. sudo service tor start
