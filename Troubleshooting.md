@@ -41,11 +41,12 @@ Still waiting for IP address...
 ```
 
 **The Fix:**
-Works for Linux Mint
+[Works for Linux Mint](https://askubuntu.com/questions/907246/how-to-disable-systemd-resolved-in-ubuntu)
 
 1. sudo systemctl enable tor
 1. sudo service tor start
 1. sudo systemctl disable systemd-resolved.service
+1. sudo systemctl stop systemd-resolved
 1. sudo unlink /etc/resolv.conf
 
 1. sudo vi /etc/resolv.conf
