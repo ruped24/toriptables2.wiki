@@ -53,7 +53,7 @@ Still waiting for IP address...
 
 1. Then add to resolv.conf below
 1. nameserver 1.1.1.1 # Your ISP DNS Server
-1. nameserver 127.0.0.1 # Tor's DNS Server
+1. nameserver 127.0.0.1 # Tor's Local DNS Server
 
 
 Possible endpoint issue. Test the active IP endpoint status.
