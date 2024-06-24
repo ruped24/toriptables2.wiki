@@ -120,7 +120,7 @@ toriptables2.py --ip
 sed -i 's/debian-tor/tor/' toriptables2.py
 ```
 
-► **[systemd-resolved.service](https://www.turek.dev/posts/disable-systemd-resolved-cleanly/)**
+► **Linux [systemd-resolved.service](https://www.turek.dev/posts/disable-systemd-resolved-cleanly/)**
 
 On Fedora create a SELinux rule
 
