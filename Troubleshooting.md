@@ -78,7 +78,7 @@ toriptables2.py --ip
 ```
 </details>
 
-► **[systemctl disable systemd-resolved.service](https://github.com/ruped24/toriptables2/wiki/Troubleshooting#getting-public-ip)**
+► **[systemctl disable systemd-resolved.service](https://askubuntu.com/questions/907246/how-to-disable-systemd-resolved-in-ubuntu)**
 
 3. Try unloading [AppArmor](https://help.ubuntu.com/community/AppArmor) profiles. Apparmor is preventing _tor_ from starting. 
 
