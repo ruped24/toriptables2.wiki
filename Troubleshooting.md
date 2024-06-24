@@ -119,9 +119,8 @@ toriptables2.py --ip
 ```bash
 sed -i 's/debian-tor/tor/' toriptables2.py
 ```
-**Linux Mint** and systemd-resolved.service DNS service
 
-► **[systemctl disable systemd-resolved.service](https://www.turek.dev/posts/disable-systemd-resolved-cleanly/)**
+► **[systemd-resolved.service](https://www.turek.dev/posts/disable-systemd-resolved-cleanly/)**
 
 On Fedora create a SELinux rule
 
