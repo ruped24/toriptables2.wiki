@@ -44,6 +44,7 @@ Still waiting for IP address...
 Works for Linux Mint:
 
 1. sudo systemctl enable tor
+1. sudo service tor start
 1. sudo systemctl disable systemd-resolved.service
 1. sudo unlink /etc/resolv.conf
 
@@ -116,6 +117,7 @@ sed -i 's/debian-tor/tor/' toriptables2.py
 Works for **Linux Mint**:
 
 1. sudo systemctl enable tor
+1. sudo service tor start
 1. sudo systemctl disable systemd-resolved.service
 1. sudo unlink /etc/resolv.conf
 
