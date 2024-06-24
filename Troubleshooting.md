@@ -116,18 +116,9 @@ toriptables2.py --ip
 ```bash
 sed -i 's/debian-tor/tor/' toriptables2.py
 ```
-Works for **Linux Mint**:
+**Linux Mint** and systemd-resolved.service DNS service
 
-1. sudo systemctl enable tor
-1. sudo service tor start
-1. sudo systemctl disable systemd-resolved.service
-1. sudo unlink /etc/resolv.conf
-
-1. sudo vi /etc/resolv.conf
-
-1. Then add to resolv.conf below
-1. nameserver 1.1.1.1 # Your ISP DNS IP
-1. nameserver 127.0.0.1 # Tor's local DNS
+► **[systemctl disable systemd-resolved.service](https://github.com/ruped24/toriptables2/wiki/Troubleshooting#getting-public-ip)**
 
 On Fedora create a SELinux rule
 
