@@ -41,6 +41,8 @@ Still waiting for IP address...
 ```
 
 **The Fix:**
+[Disable systemd-resolved Cleanly](https://www.turek.dev/posts/disable-systemd-resolved-cleanly/)
+
 [Works for Linux Mint](https://askubuntu.com/questions/907246/how-to-disable-systemd-resolved-in-ubuntu)
 
 1. sudo systemctl enable tor
