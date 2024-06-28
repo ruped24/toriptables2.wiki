@@ -58,7 +58,7 @@ Still waiting for IP address...
 * nameserver 8.8.8.8 # Any public DNS server
 * nameserver 127.0.0.1 # Tor's Local DNS Server
 
-8. sudo chattr +i /etc/resolv.conf # Brute-force
+8. sudo chattr +i /etc/resolv.conf # Brute-force :warning:
 
 
 Possible endpoint issue. Test the active IP endpoint status.
