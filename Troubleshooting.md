@@ -53,13 +53,14 @@ Still waiting for IP address...
 
 1. sudo vi /etc/resolv.conf
 
-1. Then add to resolv.conf below
+1. Then add to resolv.conf below and save
 * nameserver 1.1.1.1 # Your ISP DNS Server
 * nameserver 8.8.8.8 # Any public DNS server
 * nameserver 127.0.0.1 # Tor's Local DNS Server
 
-8. sudo chattr +i /etc/resolv.conf # Brute-force :warning:
-
+```diff
+- Brute-force: sudo chattr +i /etc/resolv.conf
+```
 
 Possible endpoint issue. Test the active IP endpoint status.
 <details><summary>Expand for command to test the active IP endpoint status</summary>
