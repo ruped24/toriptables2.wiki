@@ -55,7 +55,10 @@ Still waiting for IP address...
 
 1. Then add to resolv.conf below
 * nameserver 1.1.1.1 # Your ISP DNS Server
+* nameserver 8.8.8.8 # Any public DNS server
 * nameserver 127.0.0.1 # Tor's Local DNS Server
+
+8. sudo chattr +i /etc/resolv.conf
 
 
 Possible endpoint issue. Test the active IP endpoint status.
