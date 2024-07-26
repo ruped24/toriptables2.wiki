@@ -148,6 +148,13 @@ On Fedora create a SELinux rule
 
 Moving from **[nftables](https://wiki.debian.org/nftables#Reverting_to_legacy_xtables)**  back to legacy **[xtables](https://wiki.nftables.org/wiki-nftables/index.php/Legacy_xtables_tools)**:
 
+```bash
+sudo update-alternatives --set iptables /usr/sbin/iptables-legacy
+sudo update-alternatives --set ip6tables /usr/sbin/ip6tables-legacy
+sudo update-alternatives --set arptables /usr/sbin/arptables-legacy
+sudo update-alternatives --set ebtables /usr/sbin/ebtables-legacy
+```
+
 * `sudo update-alternatives --list iptables`
 ```
 /usr/sbin/iptables-legacy
