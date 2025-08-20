@@ -200,7 +200,7 @@ There are 2 choices for the alternative iptables (providing /usr/sbin/iptables).
 
 Until the Kali Gods nuke [Python 2.7](https://www.kali.org/blog/python-2-end-of-life/) support from their distribution.
 
-> What about security going forward? I'm in the process of [nuking](https://wiki.debian.org/Python/2Removal) Python 2.7 and all remnant from my machines.
+> What about security going forward? I'm in the process of [nuking](https://forums.debian.net/viewtopic.php?t=144859) Python 2.7 and all remnant from my machines.
 
 Personally, I compile my legacy Python 2.7 standalone scripts to a Linux [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) 64-bit LSB executable using [Nuitka](https://nuitka.net/doc/user-manual.html). 
 
