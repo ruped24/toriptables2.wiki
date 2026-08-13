@@ -18,7 +18,7 @@ Test Latency: `time toriptables2.py --ip`
 
 :100: [Hack]  A quick tweak and workaround is to change the **retries** from [**12**](https://github.com/ruped24/toriptables2/blob/d48aefaa2c86789faa583b60271961f9608279fb/toriptables2.py#L103) to 1 or 2.
 
-:100: [Fix]  Change [config.me to ident.me](https://github.com/ruped24/toriptables2/blob/8aff04f033431b6ab80dffb00d4f91af91c21897/toriptables2.py#L114)
+:100: [Fix]  Change [config.me to ident.me](https://github.com/ruped24/toriptables2/blob/5306702e28d6f12ffd806c18c61c238c66924b29/toriptables2.py#L114)
 
 </details>
 </details>   
@@ -66,7 +66,7 @@ Possible endpoint issue. Test the active IP endpoint status.
 <details><summary>Expand for command to test the active IP endpoint status</summary>
 <br>
 
-`time curl -s https://check.torproject.org/api/ip | python2 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
+`time curl -s https://check.torproject.org/api/ip | python3 -c "import sys,json; sys.stdout.write(json.load(sys.stdin)['IP'])"`
  
 </details>
 
