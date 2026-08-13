@@ -284,6 +284,10 @@ As of 2018 there aren't many IPv6 users, or IPv6 guards, so Tor over IPv6 is les
 
  Well, It depends on who you [ask](https://www.ask.com/web?o=0&l=dir&qo=serpSearchTopBox&q=Is+Tor+Really+Anonymous%3F).
 
+> I was looking for a "free" VPN not Tor per se. Do you know of any?
+
+You can give this [VPN Gate](https://github.com/ruped24/autovpn2) client a try... Your mileage may vary.
+
 </details>
 
 ***
