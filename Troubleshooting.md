@@ -139,10 +139,14 @@ On Fedora create a SELinux rule
 </details>
 
 ***
-### Notification Error:
+### GUI Notification Error:
 
 <details><summary>Expand for Notification GDBus.Error Fix</summary>
 <br>
+
+```bash
+sudo apt install notification-daemon
+```
 
 
 ```bash
