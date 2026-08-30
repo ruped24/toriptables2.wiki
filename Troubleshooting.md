@@ -139,6 +139,25 @@ On Fedora create a SELinux rule
 </details>
 
 ***
+### Notification Error:
+
+<details><summary>Expand for Notification GDBus.Error Fix</summary>
+<br>
+
+
+```bash
+sudo nano /usr/share/dbus-1/services/org.freedesktop.Notifications.service
+```
+
+```bash
+[D-BUS Service]
+Name=org.freedesktop.Notifications
+Exec=/usr/lib/notification-daemon/notification-daemon
+```
+
+</details>
+
+***
 ### Iptables Failed to initialize nf_tables:
 
 <details><summary>Expand for iptables failed to initialize nf_tables</summary>
